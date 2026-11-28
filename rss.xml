@@ -39,21 +39,5 @@ Ditambahkan: inclusionai/ling-3.2-flash</description>
       <pubDate>Fri, 27 Nov 2026 11:56:46 GMT</pubDate>
       <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
     </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1795769288075-artificial-analysis-llm-leaderboard-31be5fbd</guid>
-      <pubDate>Fri, 27 Nov 2026 08:48:04 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 48 baris hasil benchmark ditambahkan, 47 dihapus</description>
-    </item>
-    <item>
-      <title>Z.ai menambahkan glm-5.4</title>
-      <link>https://docs.bigmodel.cn/cn/update/new-releases</link>
-      <guid isPermaLink="false">1795766528193-zhipu-cn-new-releases-462e2863</guid>
-      <pubDate>Fri, 27 Nov 2026 08:02:07 GMT</pubDate>
-      <description>Zhipu (bigmodel.cn) new releases: 1 entri model baru
-
-Ditambahkan: glm-5.4</description>
-    </item>
   </channel>
 </rss>
