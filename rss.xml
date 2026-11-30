@@ -6,11 +6,72 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Alibaba Qwen menambahkan qwen-audio-3.1-live</title>
+      <link>https://x.com/i/web/status/2127335657353969688</link>
+      <guid isPermaLink="false">1796031335085-official-x-model-posts-cca8af97</guid>
+      <pubDate>Mon, 30 Nov 2026 09:35:34 GMT</pubDate>
+      <description>Official AI lab posts on X: 1 entri model baru
+
+Ditambahkan: qwen-audio-3.1-live</description>
+    </item>
+    <item>
+      <title>inclusionAI (Ant Ling/Ring) menambahkan inclusionai/zwz2-27b-qwen3.8</title>
+      <link>https://huggingface.co/inclusionai/zwz2-27b-qwen3.8</link>
+      <guid isPermaLink="false">1796028484893-inclusionai-official-model-weights-98f6dce9</guid>
+      <pubDate>Mon, 30 Nov 2026 08:48:04 GMT</pubDate>
+      <description>inclusionAI (Ant Ling) official model weights: 1 entri model baru
+
+Ditambahkan: inclusionai/zwz2-27b-qwen3.8</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added inclusionai/zwz2-27b-qwen3.8</title>
+      <link>https://huggingface.co/inclusionai/zwz2-27b-qwen3.8</link>
+      <guid isPermaLink="false">1796027750542-official-huggingface-new-models-7ee27b0c</guid>
+      <pubDate>Mon, 30 Nov 2026 08:35:50 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: inclusionai/zwz2-27b-qwen3.8</description>
+    </item>
+    <item>
       <title>Hasil benchmark Artificial Analysis berubah</title>
       <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1795996048464-artificial-analysis-llm-leaderboard-0dee579d</guid>
-      <pubDate>Sun, 29 Nov 2026 23:47:24 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 22 baris hasil benchmark ditambahkan, 21 dihapus</description>
+      <guid isPermaLink="false">1796026992100-artificial-analysis-llm-leaderboard-6ca46145</guid>
+      <pubDate>Mon, 30 Nov 2026 08:23:11 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 87 baris hasil benchmark ditambahkan, 86 dihapus</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: step-5</title>
+      <link>https://artificialanalysis.ai/models/step-5</link>
+      <guid isPermaLink="false">1796026800903-artificial-analysis-model-discovery-d71c19f3</guid>
+      <pubDate>Mon, 30 Nov 2026 08:20:00 GMT</pubDate>
+      <description>Artificial Analysis new model listings: 1 bocoran model baru
+
+Ditambahkan: step-5</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added inclusionai/zwz2-27b-qwen3.8-gguf</title>
+      <link>https://huggingface.co/inclusionai/zwz2-27b-qwen3.8-gguf</link>
+      <guid isPermaLink="false">1796025951551-official-huggingface-new-models-047e48d9</guid>
+      <pubDate>Mon, 30 Nov 2026 08:05:51 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: inclusionai/zwz2-27b-qwen3.8-gguf</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added baai/innata-0-wam-robocasa365-originalcmd</title>
+      <link>https://huggingface.co/baai/innata-0-wam-robocasa365-originalcmd</link>
+      <guid isPermaLink="false">1796011665130-official-huggingface-new-models-1cbce075</guid>
+      <pubDate>Mon, 30 Nov 2026 04:07:43 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: baai/innata-0-wam-robocasa365-originalcmd</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1796006646822-artificial-analysis-api-free-18117e99</guid>
+      <pubDate>Mon, 30 Nov 2026 02:44:02 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
     </item>
   </channel>
 </rss>
