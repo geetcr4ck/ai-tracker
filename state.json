@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793037090382-openai-api-models-f86c636b",
-    "1793037309345-openai-developer-all-models-b35945c3",
-    "1793038697203-artificial-analysis-api-free-97c7da13",
-    "1793038718072-artificial-analysis-model-discovery-025fc730",
-    "1793038791166-openrouter-models-f91f4e52",
     "1793042111573-openai-news-rss-e0fdb73c-model-page",
     "1793042941806-openai-sdk-package-models-defedc96",
     "1793044077598-anthropic-claude-code-official-code-models-5eb64a34",
@@ -499,6 +494,11 @@
     "1796041481428-bytedance-seed-models-40007de7",
     "1796070822489-official-x-model-posts-7d4645b5",
     "1796070925098-blog-mistral-e06aac65-new-page",
-    "1796071001983-mistral-models-docs-75e479b9"
+    "1796071001983-mistral-models-docs-75e479b9",
+    "1796181259274-factory-droid-registry-7c0d42c4",
+    "1796183678371-mistral-models-docs-e3a04103",
+    "1796183988040-inclusionai-official-model-weights-76adf020",
+    "1796184579275-official-x-model-posts-987f769e",
+    "1796186911902-artificial-analysis-api-free-c111d009"
   ]
 }
