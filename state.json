@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793042111573-openai-news-rss-e0fdb73c-model-page",
-    "1793042941806-openai-sdk-package-models-defedc96",
-    "1793044077598-anthropic-claude-code-official-code-models-5eb64a34",
-    "1793046029609-openrouter-models-7fd188ce",
-    "1793052834599-openai-codex-official-code-models-3579af21",
     "1793059526853-official-huggingface-lab-rotation-812874a8",
     "1793061084913-microsoft-ai-models-745456bd",
     "1793063373626-openrouter-models-420062d1",
@@ -499,6 +494,11 @@
     "1796183678371-mistral-models-docs-e3a04103",
     "1796183988040-inclusionai-official-model-weights-76adf020",
     "1796184579275-official-x-model-posts-987f769e",
-    "1796186911902-artificial-analysis-api-free-c111d009"
+    "1796186911902-artificial-analysis-api-free-c111d009",
+    "1796246000146-official-x-model-posts-257917da",
+    "1796247636390-openrouter-models-6559ed06",
+    "1796248178840-blog-openai-94548bd2-new-page",
+    "1796252955407-openrouter-models-c256ce47",
+    "1796253876712-fish-audio-blog-6e1ea83d"
   ]
 }
