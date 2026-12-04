@@ -6,6 +6,106 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1796423671169-artificial-analysis-llm-leaderboard-53805890</guid>
+      <pubDate>Fri, 04 Dec 2026 22:34:30 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 38 baris hasil benchmark ditambahkan, 39 dihapus</description>
+    </item>
+    <item>
+      <title>NVIDIA menambahkan nvidia/nemotron-3.5-bolt-e2b</title>
+      <link>https://huggingface.co/nvidia/nvidia-nemotron-3.5-bolt-e2b-bf16</link>
+      <guid isPermaLink="false">1796421043724-nvidia-official-model-weights-b70e4158</guid>
+      <pubDate>Fri, 04 Dec 2026 21:50:43 GMT</pubDate>
+      <description>NVIDIA Nemotron official model weights: 1 entri model baru
+
+Ditambahkan: nvidia/nemotron-3.5-bolt-e2b</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1796417450043-artificial-analysis-api-free-c3025619</guid>
+      <pubDate>Fri, 04 Dec 2026 20:50:48 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>Image, video &amp; audio labs menambahkan tripo-h3.5</title>
+      <link>https://api.fal.ai/v1/models</link>
+      <guid isPermaLink="false">1796416430324-fal-media-models-2db6e98b</guid>
+      <pubDate>Fri, 04 Dec 2026 20:32:21 GMT</pubDate>
+      <description>fal.ai model list (image, video and audio labs): 1 entri model baru
+
+Ditambahkan: tripo-h3.5</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan 2 models</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1796413772494-openrouter-models-67bc9321</guid>
+      <pubDate>Fri, 04 Dec 2026 19:49:30 GMT</pubDate>
+      <description>OpenRouter model catalog: 2 entri model baru
+
+Ditambahkan: anthropic/claude-mythos-5.1, anthropic/claude-mythos-5.2</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan anthropic/claude-mythos-5</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1796413377205-openrouter-models-aef42702</guid>
+      <pubDate>Fri, 04 Dec 2026 19:42:54 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: anthropic/claude-mythos-5</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan openai/gpt-5.6-cyber</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1796412581771-openrouter-models-e413dbf4</guid>
+      <pubDate>Fri, 04 Dec 2026 19:29:38 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: openai/gpt-5.6-cyber</description>
+    </item>
+    <item>
+      <title>Halaman web baru Claude</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <guid isPermaLink="false">1796412332301-blog-anthropic-research-2689cd48-new-page</guid>
+      <pubDate>Fri, 04 Dec 2026 19:25:30 GMT</pubDate>
+      <description>Anthropic Research: halaman web baru</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1796410137085-artificial-analysis-llm-leaderboard-b17cda5d</guid>
+      <pubDate>Fri, 04 Dec 2026 18:48:56 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 97 baris hasil benchmark ditambahkan, 96 dihapus</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: minimax-m4</title>
+      <link>https://artificialanalysis.ai/models/minimax-m4</link>
+      <guid isPermaLink="false">1796409957272-artificial-analysis-model-discovery-523bfd24</guid>
+      <pubDate>Fri, 04 Dec 2026 18:45:57 GMT</pubDate>
+      <description>Artificial Analysis new model listings: 1 bocoran model baru
+
+Ditambahkan: minimax-m4</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/main</link>
+      <guid isPermaLink="false">1796406164221-models-dev-commits-fbb11855</guid>
+      <pubDate>Fri, 04 Dec 2026 17:42:43 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: claude-sonnet-4.5, gemini-3-pro-image</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/main</link>
+      <guid isPermaLink="false">1796405260635-models-dev-commits-7d230dca</guid>
+      <pubDate>Fri, 04 Dec 2026 17:27:40 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: glm-5.2, glm-5.2-fast, glm-5.3-flash, kimi-k2.7, minimax-m4</description>
+    </item>
+    <item>
       <title>Halaman web baru ChatGPT/OpenAI</title>
       <link>https://openai.com/index/expanding-ai-access-california-government</link>
       <guid isPermaLink="false">1796401841048-blog-openai-e022e7a3-new-page</guid>
@@ -316,106 +416,6 @@ Ditambahkan: flux-3.1-image</description>
       <guid isPermaLink="false">1796321216432-blog-google-ai-2aeb22e7-new-page</guid>
       <pubDate>Thu, 03 Dec 2026 18:06:56 GMT</pubDate>
       <description>Google AI Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Microsoft menghapus mai-transcribe-2</title>
-      <link>https://microsoft.ai/models/</link>
-      <guid isPermaLink="false">1796318061439-microsoft-ai-models-563019d6-confirmed-removal</guid>
-      <pubDate>Thu, 03 Dec 2026 17:14:20 GMT</pubDate>
-      <description>Microsoft AI models: 1 removed model entry</description>
-    </item>
-    <item>
-      <title>Microsoft menambahkan mai-transcribe-2.5</title>
-      <link>https://microsoft.ai/models/</link>
-      <guid isPermaLink="false">1796317762182-microsoft-ai-models-563019d6</guid>
-      <pubDate>Thu, 03 Dec 2026 17:09:18 GMT</pubDate>
-      <description>Microsoft AI models: 1 entri model baru
-
-Ditambahkan: mai-transcribe-2.5</description>
-    </item>
-    <item>
-      <title>Microsoft menambahkan mai-transcribe-2-5</title>
-      <link>https://microsoft.ai/news/mai-transcribe-2-5</link>
-      <guid isPermaLink="false">1796317336509-microsoft-ai-news-sitemap-17e89c11-model-page</guid>
-      <pubDate>Thu, 03 Dec 2026 17:02:15 GMT</pubDate>
-      <description>Microsoft AI newsroom: 1 entri model baru
-
-Ditambahkan: mai-transcribe-2-5</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan microsoft/mai-transcribe-2.5</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796317321322-openrouter-models-bfe8d3e7</guid>
-      <pubDate>Thu, 03 Dec 2026 17:01:58 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: microsoft/mai-transcribe-2.5</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
-      <guid isPermaLink="false">1796316589160-artificial-analysis-api-free-3f866f59</guid>
-      <pubDate>Thu, 03 Dec 2026 16:49:47 GMT</pubDate>
-      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan minimax/minimax-m4</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796311661208-openrouter-models-a47f385e</guid>
-      <pubDate>Thu, 03 Dec 2026 15:27:39 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: minimax/minimax-m4</description>
-    </item>
-    <item>
-      <title>MiniMax/Hailuo menambahkan minimax-m4</title>
-      <link>https://x.com/i/web/status/2128508504067436763</link>
-      <guid isPermaLink="false">1796310954401-official-x-model-posts-2-78e25a5f</guid>
-      <pubDate>Thu, 03 Dec 2026 15:15:54 GMT</pubDate>
-      <description>Official AI lab posts on X (group 2): 1 entri model baru
-
-Ditambahkan: minimax-m4</description>
-    </item>
-    <item>
-      <title>Halaman web baru Microsoft</title>
-      <link>https://commandline.microsoft.com/</link>
-      <guid isPermaLink="false">1796310657894-microsoft-command-line-sitemap-905907d5-new-page</guid>
-      <pubDate>Thu, 03 Dec 2026 15:10:55 GMT</pubDate>
-      <description>Microsoft Command Line blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Claude: 5 new model leaks</title>
-      <link>https://platform.claude.com/playground</link>
-      <guid isPermaLink="false">1796310452851-claude-console-app-models-06d6d4c5</guid>
-      <pubDate>Thu, 03 Dec 2026 15:07:30 GMT</pubDate>
-      <description>Claude console models: 5 new model leaks
-
-Ditambahkan: claude-3-5-haiku, claude-3-5-haiku-latest, claude-3-7-sonnet, claude-3-haiku, claude-sonnet-4-20250514</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1796305256338-artificial-analysis-llm-leaderboard-cc422fe5</guid>
-      <pubDate>Thu, 03 Dec 2026 13:40:55 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 23 baris hasil benchmark ditambahkan, 22 dihapus</description>
-    </item>
-    <item>
-      <title>OpenBMB/MiniCPM menambahkan minicpm5-15b-a2.5b</title>
-      <link>https://x.com/i/web/status/2128481966773452987</link>
-      <guid isPermaLink="false">1796304626028-official-x-model-posts-3-5b9e2caf</guid>
-      <pubDate>Thu, 03 Dec 2026 13:30:25 GMT</pubDate>
-      <description>Official AI lab posts on X (group 3): 1 entri model baru
-
-Ditambahkan: minicpm5-15b-a2.5b</description>
-    </item>
-    <item>
-      <title>Bocoran model MiniMax/Hailuo: MiniMax-M4</title>
-      <link>https://agent.minimax.io/minimax-cloud/api/v1/config</link>
-      <guid isPermaLink="false">1796303049503-minimax-agent-model-catalog-68cca9f4</guid>
-      <pubDate>Thu, 03 Dec 2026 13:04:09 GMT</pubDate>
-      <description>MiniMax Agent model selector: 1 bocoran model baru
-
-Ditambahkan: MiniMax-M4</description>
     </item>
   </channel>
 </rss>
