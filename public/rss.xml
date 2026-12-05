@@ -6,6 +6,51 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Katalog model berubah (referensi kode): gemini-4-hydrogen</title>
+      <link>https://github.com/anomalyco/models.dev/commits/main</link>
+      <guid isPermaLink="false">1796484662405-models-dev-commits-4c5cd38d</guid>
+      <pubDate>Sat, 05 Dec 2026 15:31:02 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-4-hydrogen</description>
+    </item>
+    <item>
+      <title>Tencent Hunyuan/Hy menambahkan 2 models</title>
+      <link>https://huggingface.co/tencent/wemm-decision-4b</link>
+      <guid isPermaLink="false">1796484629304-tencent-official-model-weights-2d899c64</guid>
+      <pubDate>Sat, 05 Dec 2026 15:30:29 GMT</pubDate>
+      <description>Tencent Hy official model weights: 2 entri model baru
+
+Ditambahkan: tencent/wemm-decision-4b, tencent/wemm-decision-9b</description>
+    </item>
+    <item>
+      <title>Tencent Hunyuan/Hy menambahkan tencent/wemm-decision-35b-a3b</title>
+      <link>https://huggingface.co/tencent/wemm-decision-35b-a3b</link>
+      <guid isPermaLink="false">1796483893950-tencent-official-model-weights-9d923eee</guid>
+      <pubDate>Sat, 05 Dec 2026 15:18:13 GMT</pubDate>
+      <description>Tencent Hy official model weights: 1 entri model baru
+
+Ditambahkan: tencent/wemm-decision-35b-a3b</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): qwen4-35b-a3b-uncensored</title>
+      <link>https://github.com/anomalyco/models.dev/commits/main</link>
+      <guid isPermaLink="false">1796483754009-models-dev-commits-a6ded467</guid>
+      <pubDate>Sat, 05 Dec 2026 15:15:53 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: qwen4-35b-a3b-uncensored</description>
+    </item>
+    <item>
+      <title>Tencent Hunyuan/Hy menambahkan tencent/wemm-decision-27b</title>
+      <link>https://huggingface.co/tencent/wemm-decision-27b</link>
+      <guid isPermaLink="false">1796483528304-tencent-official-model-weights-4d29281f</guid>
+      <pubDate>Sat, 05 Dec 2026 15:12:08 GMT</pubDate>
+      <description>Tencent Hy official model weights: 1 entri model baru
+
+Ditambahkan: tencent/wemm-decision-27b</description>
+    </item>
+    <item>
       <title>Katalog model berubah (referensi kode): gemini-4-carbon</title>
       <link>https://github.com/anomalyco/models.dev/commits/main</link>
       <guid isPermaLink="false">1796444793301-models-dev-commits-ecf29e79</guid>
@@ -356,63 +401,6 @@ Ditambahkan: amazon/rerank-v1, cohere/embed-english-v3.0, cohere/embed-multiling
       <description>OpenRouter model catalog: 1 entri model baru
 
 Ditambahkan: recraft/recraft-v2</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026</link>
-      <guid isPermaLink="false">1796335687411-blog-google-ai-6476dbe1-new-page</guid>
-      <pubDate>Thu, 03 Dec 2026 22:08:07 GMT</pubDate>
-      <description>Google AI Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/main</link>
-      <guid isPermaLink="false">1796332693871-models-dev-commits-17ad430b</guid>
-      <pubDate>Thu, 03 Dec 2026 21:18:13 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: glm-5.3-flash-z-ai, minimax-m3</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/main</link>
-      <guid isPermaLink="false">1796331790143-models-dev-commits-33b8f6e4</guid>
-      <pubDate>Thu, 03 Dec 2026 21:03:09 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: glm-5-4-261123, glm-5.3-flashx, kimi-k3.1, qwen-audio-3.1-tts</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/openclaw/openclaw/releases</link>
-      <guid isPermaLink="false">1796330876722-openclaw-github-releases-016b4303</guid>
-      <pubDate>Thu, 03 Dec 2026 20:47:56 GMT</pubDate>
-      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gemini-4-neon, glm-5.4</description>
-    </item>
-    <item>
-      <title>Halaman web baru Claude</title>
-      <link>https://www.anthropic.com/research/2026-midterms</link>
-      <guid isPermaLink="false">1796325306388-blog-anthropic-research-1b903b20-new-page</guid>
-      <pubDate>Thu, 03 Dec 2026 19:15:06 GMT</pubDate>
-      <description>Anthropic Research: halaman web baru</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026</link>
-      <guid isPermaLink="false">1796324833767-blog-google-ai-caf18db2-new-page</guid>
-      <pubDate>Thu, 03 Dec 2026 19:07:13 GMT</pubDate>
-      <description>Google AI Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan black-forest-labs/flux-3-1-image</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796324112474-openrouter-models-d7c58cc6</guid>
-      <pubDate>Thu, 03 Dec 2026 18:55:10 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: black-forest-labs/flux-3-1-image</description>
     </item>
   </channel>
 </rss>
