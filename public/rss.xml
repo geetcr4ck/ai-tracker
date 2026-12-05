@@ -6,6 +6,33 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Katalog model berubah (referensi kode): gemini-4-carbon</title>
+      <link>https://github.com/anomalyco/models.dev/commits/main</link>
+      <guid isPermaLink="false">1796444793301-models-dev-commits-ecf29e79</guid>
+      <pubDate>Sat, 05 Dec 2026 04:26:33 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-4-carbon</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): gemini-4</title>
+      <link>https://github.com/openclaw/openclaw/releases</link>
+      <guid isPermaLink="false">1796438436456-openclaw-github-releases-e51ae441</guid>
+      <pubDate>Sat, 05 Dec 2026 02:40:36 GMT</pubDate>
+      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-4</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan stealth/tinsel-alpha</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1796433597485-openrouter-models-1271aaac</guid>
+      <pubDate>Sat, 05 Dec 2026 01:19:53 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: stealth/tinsel-alpha</description>
+    </item>
+    <item>
       <title>Hasil benchmark Artificial Analysis berubah</title>
       <link>https://artificialanalysis.ai/leaderboards/models</link>
       <guid isPermaLink="false">1796423671169-artificial-analysis-llm-leaderboard-53805890</guid>
@@ -386,36 +413,6 @@ Ditambahkan: gemini-4-neon, glm-5.4</description>
       <description>OpenRouter model catalog: 1 entri model baru
 
 Ditambahkan: black-forest-labs/flux-3-1-image</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</link>
-      <guid isPermaLink="false">1796322418490-blog-google-ai-c4ef2b37-new-page</guid>
-      <pubDate>Thu, 03 Dec 2026 18:26:58 GMT</pubDate>
-      <description>Google AI Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Halaman web baru Cognition SWE</title>
-      <link>https://cognition.com/blog/cognition-at-78b</link>
-      <guid isPermaLink="false">1796322116722-blog-cognition-f0117c7d-new-page</guid>
-      <pubDate>Thu, 03 Dec 2026 18:21:56 GMT</pubDate>
-      <description>Cognition Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Black Forest Labs/FLUX menambahkan flux-3.1-image</title>
-      <link>https://x.com/i/web/status/2128552176729694556</link>
-      <guid isPermaLink="false">1796321367302-official-x-model-posts-2-f9fd221c</guid>
-      <pubDate>Thu, 03 Dec 2026 18:09:27 GMT</pubDate>
-      <description>Official AI lab posts on X (group 2): 1 entri model baru
-
-Ditambahkan: flux-3.1-image</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates</link>
-      <guid isPermaLink="false">1796321216432-blog-google-ai-2aeb22e7-new-page</guid>
-      <pubDate>Thu, 03 Dec 2026 18:06:56 GMT</pubDate>
-      <description>Google AI Blog: halaman web baru</description>
     </item>
   </channel>
 </rss>

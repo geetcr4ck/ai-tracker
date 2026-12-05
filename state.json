@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793113213752-microsoft-ai-models-63927df4",
-    "1793113219098-microsoft-ai-news-sitemap-b89d421f-model-page",
-    "1793113384665-microsoft-ai-news-sitemap-d4425442-model-page",
-    "1793113401442-microsoft-ai-news-sitemap-bf581e6b-model-page",
-    "1793113729397-arena-live-model-roster-92506d53",
     "1793113807399-microsoft-ai-news-sitemap-ad46ff96-model-page",
     "1793117941624-openbmb-official-model-weights-3d5b8de6",
     "1793119874019-liquid-models-docs-a4b90351",
@@ -499,6 +494,11 @@
     "1796317321322-openrouter-models-bfe8d3e7",
     "1796317336509-microsoft-ai-news-sitemap-17e89c11-model-page",
     "1796317762182-microsoft-ai-models-563019d6",
-    "1796318061439-microsoft-ai-models-563019d6-confirmed-removal"
+    "1796318061439-microsoft-ai-models-563019d6-confirmed-removal",
+    "1796324112474-openrouter-models-d7c58cc6",
+    "1796324833767-blog-google-ai-caf18db2-new-page",
+    "1796325306388-blog-anthropic-research-1b903b20-new-page",
+    "1796330876722-openclaw-github-releases-016b4303",
+    "1796331790143-models-dev-commits-33b8f6e4"
   ]
 }
