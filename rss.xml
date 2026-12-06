@@ -6,6 +6,45 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1796547146126-artificial-analysis-api-free-3737fc9d</guid>
+      <pubDate>Sun, 06 Dec 2026 08:52:24 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1796534322887-artificial-analysis-llm-leaderboard-e64b3245</guid>
+      <pubDate>Sun, 06 Dec 2026 05:18:42 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 73 baris hasil benchmark ditambahkan, 72 dihapus</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI upcoming model: openai/astra</title>
+      <link>https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/</link>
+      <guid isPermaLink="false">1796533575067-openai-astra-official-preview-5dc06a48</guid>
+      <pubDate>Sun, 06 Dec 2026 05:06:12 GMT</pubDate>
+      <description>OpenAI Astra official preview: 1 upcoming model preview
+
+Ditambahkan: openai/astra</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI menghapus openai/astra</title>
+      <link>https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/</link>
+      <guid isPermaLink="false">1796532670347-openai-astra-official-preview-c098203a</guid>
+      <pubDate>Sun, 06 Dec 2026 04:50:55 GMT</pubDate>
+      <description>OpenAI Astra official preview: 1 removed model entry</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): gemma-4</title>
+      <link>https://github.com/anomalyco/models.dev/commits/main</link>
+      <guid isPermaLink="false">1796531723912-models-dev-commits-49a23805</guid>
+      <pubDate>Sun, 06 Dec 2026 04:35:23 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemma-4</description>
+    </item>
+    <item>
       <title>Katalog model berubah (referensi kode): gemini-2.5</title>
       <link>https://github.com/openclaw/openclaw/releases</link>
       <guid isPermaLink="false">1796515908762-openclaw-github-releases-35f995e5</guid>
@@ -349,56 +388,6 @@ Ditambahkan: qwen4-35b-a3b</description>
       <description>Google Antigravity changelog: 1 entri model baru
 
 Ditambahkan: gemma-4</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/main</link>
-      <guid isPermaLink="false">1796370634261-models-dev-commits-e88d9343</guid>
-      <pubDate>Fri, 04 Dec 2026 07:50:33 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: deepseek-v4-pro-0813-byteplus, deepseek-v4.1-flash, qwen3.6</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1796364715913-artificial-analysis-llm-leaderboard-5053fcf1</guid>
-      <pubDate>Fri, 04 Dec 2026 06:11:55 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 91 baris hasil benchmark ditambahkan, 90 dihapus</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: glm-5.4</title>
-      <link>https://artificialanalysis.ai/models/glm-5-4</link>
-      <guid isPermaLink="false">1796364291364-artificial-analysis-model-discovery-a9f714a1</guid>
-      <pubDate>Fri, 04 Dec 2026 06:04:49 GMT</pubDate>
-      <description>Artificial Analysis new model listings: 1 bocoran model baru
-
-Ditambahkan: glm-5.4</description>
-    </item>
-    <item>
-      <title>Katalog model berubah: added inclusionai/singvl_s1_27b_gguf</title>
-      <link>https://huggingface.co/inclusionai/singvl_s1_27b_gguf</link>
-      <guid isPermaLink="false">1796362678611-official-huggingface-new-models-2d07e2e8</guid>
-      <pubDate>Fri, 04 Dec 2026 05:37:58 GMT</pubDate>
-      <description>Official vendor Hugging Face repositories: 1 entri model baru
-
-Ditambahkan: inclusionai/singvl_s1_27b_gguf</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1796357547182-artificial-analysis-llm-leaderboard-00fc3d7f</guid>
-      <pubDate>Fri, 04 Dec 2026 04:12:26 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 1 baris hasil benchmark ditambahkan, 1 dihapus</description>
-    </item>
-    <item>
-      <title>Image, video &amp; audio labs menambahkan tripo-h3.5</title>
-      <link>https://x.com/i/web/status/2128688165057900877</link>
-      <guid isPermaLink="false">1796353795224-official-x-model-posts-4-e37d8d75</guid>
-      <pubDate>Fri, 04 Dec 2026 03:09:55 GMT</pubDate>
-      <description>Official AI lab posts on X (group 4): 1 entri model baru
-
-Ditambahkan: tripo-h3.5</description>
     </item>
   </channel>
 </rss>
