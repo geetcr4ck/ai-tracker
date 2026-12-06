@@ -6,6 +6,24 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Katalog model berubah (referensi kode): gpt-5-mini</title>
+      <link>https://github.com/anomalyco/models.dev/commits/main</link>
+      <guid isPermaLink="false">1796578767520-models-dev-commits-f912a9c0</guid>
+      <pubDate>Sun, 06 Dec 2026 17:39:27 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gpt-5-mini</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): qwen3</title>
+      <link>https://github.com/anomalyco/models.dev/commits/main</link>
+      <guid isPermaLink="false">1796577860368-models-dev-commits-95210904</guid>
+      <pubDate>Sun, 06 Dec 2026 17:24:19 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: qwen3</description>
+    </item>
+    <item>
       <title>Hasil benchmark Artificial Analysis berubah</title>
       <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
       <guid isPermaLink="false">1796547146126-artificial-analysis-api-free-3737fc9d</guid>
@@ -354,40 +372,6 @@ Ditambahkan: black-forest-labs/flung-8b</description>
       <guid isPermaLink="false">1796373989774-blog-mistral-8920a21b-new-page</guid>
       <pubDate>Fri, 04 Dec 2026 08:46:28 GMT</pubDate>
       <description>Mistral AI News: halaman web baru</description>
-    </item>
-    <item>
-      <title>Gemini menghapus 2 models</title>
-      <link>https://ai.google.dev/gemma/docs/get_started</link>
-      <guid isPermaLink="false">1796373821482-google-gemma-models-docs-a52eee7e</guid>
-      <pubDate>Fri, 04 Dec 2026 08:43:41 GMT</pubDate>
-      <description>Google Gemma models docs: 2 removed model entries</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan 8 models</title>
-      <link>https://chatgpt.com/pricing</link>
-      <guid isPermaLink="false">1796373738353-chatgpt-pricing-97d9bb9e</guid>
-      <pubDate>Fri, 04 Dec 2026 08:42:17 GMT</pubDate>
-      <description>ChatGPT pricing: 8 entri model baru
-
-Ditambahkan: gpt-5-thinking-mini, gpt-5.6-luna, gpt-5.6-sol, gpt-5.6-sol-pro, gpt-5.6-terra, gpt-6-luna, gpt-6-sol, gpt-6.1-sol</description>
-    </item>
-    <item>
-      <title>Alibaba Qwen menambahkan qwen4-35b-a3b</title>
-      <link>https://help.aliyun.com/zh/model-studio/newly-released-models</link>
-      <guid isPermaLink="false">1796373556429-qwen-cn-newly-released-models-235a4e89</guid>
-      <pubDate>Fri, 04 Dec 2026 08:39:13 GMT</pubDate>
-      <description>Alibaba Model Studio (CN) newly released models: 1 entri model baru
-
-Ditambahkan: qwen4-35b-a3b</description>
-    </item>
-    <item>
-      <title>Gemini menambahkan gemma-4</title>
-      <link>https://antigravity.google/docs/changelog</link>
-      <guid isPermaLink="false">1796373494248-google-antigravity-changelog-models-a1944e3b</guid>
-      <pubDate>Fri, 04 Dec 2026 08:38:11 GMT</pubDate>
-      <description>Google Antigravity changelog: 1 entri model baru
-
-Ditambahkan: gemma-4</description>
     </item>
   </channel>
 </rss>

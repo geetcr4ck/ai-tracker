@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793153699932-artificial-analysis-api-free-978abf4f",
-    "1793195747108-cloudflare-gateway-catalog-269aac21",
-    "1793199553763-nvidia-official-model-weights-401eaeba",
-    "1793199711619-lightricks-official-model-weights-2be397a2",
-    "1793207012486-official-x-model-posts-aa9fc48b",
     "1793207476927-artificial-analysis-api-free-11da2943",
     "1793207685707-artificial-analysis-model-discovery-e6565ec3",
     "1793209080507-cloudflare-gateway-catalog-cc1a7c55",
@@ -499,6 +494,11 @@
     "1796373821482-google-gemma-models-docs-a52eee7e",
     "1796373989774-blog-mistral-8920a21b-new-page",
     "1796374018204-blog-openai-662aa2e2-new-page",
-    "1796374220591-artificial-analysis-api-free-f2975944"
+    "1796374220591-artificial-analysis-api-free-f2975944",
+    "1796383331569-official-huggingface-new-models-ce736f0b",
+    "1796387258862-openrouter-models-b1815e85",
+    "1796391340336-elevenlabs-changelog-models-6855b0a7",
+    "1796393478757-openrouter-models-8df656be",
+    "1796397990787-artificial-analysis-llm-leaderboard-f33dd308"
   ]
 }
