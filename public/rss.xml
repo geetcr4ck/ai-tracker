@@ -6,6 +6,15 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Katalog model berubah (referensi kode): gemini-2.5</title>
+      <link>https://github.com/openclaw/openclaw/releases</link>
+      <guid isPermaLink="false">1796515908762-openclaw-github-releases-35f995e5</guid>
+      <pubDate>Sun, 06 Dec 2026 00:11:48 GMT</pubDate>
+      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-2.5</description>
+    </item>
+    <item>
       <title>Katalog model berubah (referensi kode): gemini-4</title>
       <link>https://github.com/anomalyco/models.dev/commits/main</link>
       <guid isPermaLink="false">1796497782353-models-dev-commits-c0b81627</guid>
@@ -390,22 +399,6 @@ Ditambahkan: inclusionai/singvl_s1_27b_gguf</description>
       <description>Official AI lab posts on X (group 4): 1 entri model baru
 
 Ditambahkan: tripo-h3.5</description>
-    </item>
-    <item>
-      <title>Alibaba Qwen menambahkan 2 models</title>
-      <link>https://docs.qwencloud.com/changelog/models</link>
-      <guid isPermaLink="false">1796352209035-qwencloud-model-changelog-5c34a5c3</guid>
-      <pubDate>Fri, 04 Dec 2026 02:43:27 GMT</pubDate>
-      <description>Qwen Cloud model changelog: 2 entri model baru
-
-Ditambahkan: qwen4, qwen4-35b-a3b</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1796351115568-artificial-analysis-llm-leaderboard-b4f1da1f</guid>
-      <pubDate>Fri, 04 Dec 2026 02:25:15 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 46 baris hasil benchmark ditambahkan, 49 dihapus</description>
     </item>
   </channel>
 </rss>
