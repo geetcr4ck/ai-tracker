@@ -359,19 +359,5 @@ Ditambahkan: black-forest-labs/flung-8b</description>
       <pubDate>Fri, 04 Dec 2026 08:50:19 GMT</pubDate>
       <description>Artificial Analysis API free LLM data: 2 baris hasil benchmark ditambahkan</description>
     </item>
-    <item>
-      <title>ChatGPT/OpenAI new webpages</title>
-      <link>https://openai.com/index/how-we-measure-alignment</link>
-      <guid isPermaLink="false">1796374018204-blog-openai-662aa2e2-new-page</guid>
-      <pubDate>Fri, 04 Dec 2026 08:46:57 GMT</pubDate>
-      <description>OpenAI News: 2 new webpages</description>
-    </item>
-    <item>
-      <title>Halaman web baru Mistral AI</title>
-      <link>https://mistral.ai/news/mistral-crash-dynamics</link>
-      <guid isPermaLink="false">1796373989774-blog-mistral-8920a21b-new-page</guid>
-      <pubDate>Fri, 04 Dec 2026 08:46:28 GMT</pubDate>
-      <description>Mistral AI News: halaman web baru</description>
-    </item>
   </channel>
 </rss>
