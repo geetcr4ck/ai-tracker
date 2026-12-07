@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793216019476-openrouter-models-46602b11-confirmed-removal",
-    "1793216083875-openrouter-models-7d444bdc",
-    "1793218273985-anthropic-news-ebffe168-new-page",
-    "1793218570174-openrouter-models-754b34f6",
-    "1793221731167-microsoft-command-line-sitemap-f8128d70-new-page",
     "1793224541079-official-huggingface-new-models-14ed10ad",
     "1793225474956-gemini-models-docs-aebfbf89",
     "1793225776409-gemini-models-docs-aebfbf89-confirmed-removal",
@@ -499,6 +494,11 @@
     "1796401841048-blog-openai-e022e7a3-new-page",
     "1796405260635-models-dev-commits-7d230dca",
     "1796406164221-models-dev-commits-fbb11855",
-    "1796409957272-artificial-analysis-model-discovery-523bfd24"
+    "1796409957272-artificial-analysis-model-discovery-523bfd24",
+    "1796410137085-artificial-analysis-llm-leaderboard-b17cda5d",
+    "1796412332301-blog-anthropic-research-2689cd48-new-page",
+    "1796412581771-openrouter-models-e413dbf4",
+    "1796413377205-openrouter-models-aef42702",
+    "1796413772494-openrouter-models-67bc9321"
   ]
 }
