@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793224541079-official-huggingface-new-models-14ed10ad",
-    "1793225474956-gemini-models-docs-aebfbf89",
-    "1793225776409-gemini-models-docs-aebfbf89-confirmed-removal",
-    "1793233723727-artificial-analysis-api-free-03db53c6",
-    "1793236079156-openrouter-models-3ca400a1",
     "1793240709523-qwen-model-pricing-docs-7fef61c2",
     "1793245608263-volcengine-ark-model-docs-3d15d295",
     "1793247182687-official-x-model-posts-3-a607ea5c",
@@ -499,6 +494,11 @@
     "1796412332301-blog-anthropic-research-2689cd48-new-page",
     "1796412581771-openrouter-models-e413dbf4",
     "1796413377205-openrouter-models-aef42702",
-    "1796413772494-openrouter-models-67bc9321"
+    "1796413772494-openrouter-models-67bc9321",
+    "1796483528304-tencent-official-model-weights-4d29281f",
+    "1796483754009-models-dev-commits-a6ded467",
+    "1796483893950-tencent-official-model-weights-9d923eee",
+    "1796484629304-tencent-official-model-weights-2d899c64",
+    "1796484662405-models-dev-commits-4c5cd38d"
   ]
 }
