@@ -6,6 +6,56 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1796789182571-artificial-analysis-api-free-d26e39dd</guid>
+      <pubDate>Wed, 09 Dec 2026 04:06:20 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): qwen3.8-omni-flash</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1796784395907-models-dev-commits-33638e78</guid>
+      <pubDate>Wed, 09 Dec 2026 02:46:35 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: qwen3.8-omni-flash</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: solar-mini-4.5</title>
+      <link>https://artificialanalysis.ai/models/solar-mini-4-5</link>
+      <guid isPermaLink="false">1796778357728-artificial-analysis-model-discovery-f74f49d7</guid>
+      <pubDate>Wed, 09 Dec 2026 01:05:57 GMT</pubDate>
+      <description>Artificial Analysis new model listings: 1 bocoran model baru
+
+Ditambahkan: solar-mini-4.5</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1796775845256-artificial-analysis-llm-leaderboard-801fde82</guid>
+      <pubDate>Wed, 09 Dec 2026 00:24:05 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 50 baris hasil benchmark ditambahkan, 49 dihapus</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): google/nano-banana-3</title>
+      <link>https://github.com/cloudflare/cloudflare-docs/blob/b01cecde49cd2910981a5ff84de6867a538b9e26/src/content/catalog-models/google-nano-banana-3.json</link>
+      <guid isPermaLink="false">1796775611283-cloudflare-gateway-catalog-3c891f08</guid>
+      <pubDate>Wed, 09 Dec 2026 00:20:09 GMT</pubDate>
+      <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: google/nano-banana-3</description>
+    </item>
+    <item>
+      <title>Cognition SWE menambahkan 2 models</title>
+      <link>https://docs.devin.ai/desktop/models</link>
+      <guid isPermaLink="false">1796775105515-devin-desktop-models-docs-cc44b4c6</guid>
+      <pubDate>Wed, 09 Dec 2026 00:11:45 GMT</pubDate>
+      <description>Devin desktop models docs: 2 entri model baru
+
+Ditambahkan: gpt-6.2-astra, gpt-6.2-sol</description>
+    </item>
+    <item>
       <title>Halaman web baru ChatGPT/OpenAI</title>
       <link>https://openai.com/index/vulnerability-response-with-ai</link>
       <guid isPermaLink="false">1796764348943-blog-openai-12e84c4b-new-page</guid>
@@ -382,60 +432,6 @@ Ditambahkan: qwen-audio-3.1</description>
       <description>Google Antigravity CLI model strings: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
 
 Ditambahkan: gemini-3</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): gpt-33</title>
-      <link>https://registry.npmjs.org/@github/copilot-linux-x64/-/copilot-linux-x64-1.0.123-2.tgz</link>
-      <guid isPermaLink="false">1796700919550-github-copilot-native-models-6864b9d0</guid>
-      <pubDate>Tue, 08 Dec 2026 03:34:32 GMT</pubDate>
-      <description>GitHub Copilot CLI build diffs: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gpt-33</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan 3 models</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796700866730-openrouter-models-1ef8d2b8</guid>
-      <pubDate>Tue, 08 Dec 2026 03:34:23 GMT</pubDate>
-      <description>OpenRouter model catalog: 3 entri model baru
-
-Ditambahkan: alibaba/happywan, qwen/qwen-audio-3.1-asr-flash-filetrans, qwen/qwen-audio-3.1-tts-next</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan alibaba/happywan-prime</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796680297086-openrouter-models-11164dd7</guid>
-      <pubDate>Mon, 07 Dec 2026 21:51:35 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: alibaba/happywan-prime</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan assemblyai/assemblyai-tts-1-1</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796679317866-openrouter-models-1ea83abc</guid>
-      <pubDate>Mon, 07 Dec 2026 21:35:15 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: assemblyai/assemblyai-tts-1-1</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): claude-sonnet-4-5</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1796677495703-models-dev-commits-c52cc552</guid>
-      <pubDate>Mon, 07 Dec 2026 21:04:55 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: claude-sonnet-4-5</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan gpt-6.2-sol</title>
-      <link>https://chatgpt.com/pricing</link>
-      <guid isPermaLink="false">1796677296380-chatgpt-pricing-7993eb5d</guid>
-      <pubDate>Mon, 07 Dec 2026 21:01:35 GMT</pubDate>
-      <description>ChatGPT pricing: 1 entri model baru
-
-Ditambahkan: gpt-6.2-sol</description>
     </item>
   </channel>
 </rss>
