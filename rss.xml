@@ -6,6 +6,188 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Halaman web baru ChatGPT/OpenAI</title>
+      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+      <guid isPermaLink="false">1796851340207-blog-openai-2b11e3ce-new-page</guid>
+      <pubDate>Wed, 09 Dec 2026 21:22:19 GMT</pubDate>
+      <description>OpenAI News: halaman web baru</description>
+    </item>
+    <item>
+      <title>Halaman web baru ChatGPT/OpenAI</title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <guid isPermaLink="false">1796848926875-blog-openai-ee2332c4-new-page</guid>
+      <pubDate>Wed, 09 Dec 2026 20:42:06 GMT</pubDate>
+      <description>OpenAI News: halaman web baru</description>
+    </item>
+    <item>
+      <title>Halaman web baru Thinking Machines</title>
+      <link>https://thinkingmachines.ai/news/tinker-serving</link>
+      <guid isPermaLink="false">1796845410089-blog-thinking-machines-news-4820d678-new-page</guid>
+      <pubDate>Wed, 09 Dec 2026 19:43:29 GMT</pubDate>
+      <description>Thinking Machines News: halaman web baru</description>
+    </item>
+    <item>
+      <title>Thinking Machines menambahkan thinkingmachines/inkling-2-mini</title>
+      <link>https://tinker-docs.thinkingmachines.ai/tinker/serverless.json</link>
+      <guid isPermaLink="false">1796842406031-thinking-machines-serverless-catalog-94d8e615</guid>
+      <pubDate>Wed, 09 Dec 2026 18:53:25 GMT</pubDate>
+      <description>Thinking Machines inference model catalog: 1 entri model baru
+
+Ditambahkan: thinkingmachines/inkling-2-mini</description>
+    </item>
+    <item>
+      <title>NVIDIA menambahkan nvidia/nemotron-labs-agent-context-aware-rerank-4b</title>
+      <link>https://huggingface.co/nvidia/nemotron-labs-agent-context-aware-rerank-4b</link>
+      <guid isPermaLink="false">1796841519711-nvidia-official-model-weights-26a25f36</guid>
+      <pubDate>Wed, 09 Dec 2026 18:38:39 GMT</pubDate>
+      <description>NVIDIA Nemotron official model weights: 1 entri model baru
+
+Ditambahkan: nvidia/nemotron-labs-agent-context-aware-rerank-4b</description>
+    </item>
+    <item>
+      <title>Halaman web baru Claude</title>
+      <link>https://www.anthropic.com/research/multi-agent-governance</link>
+      <guid isPermaLink="false">1796839889537-blog-anthropic-research-061d862a-new-page</guid>
+      <pubDate>Wed, 09 Dec 2026 18:11:29 GMT</pubDate>
+      <description>Anthropic Research: halaman web baru</description>
+    </item>
+    <item>
+      <title>Black Forest Labs/FLUX menambahkan flux-3.1-video</title>
+      <link>https://x.com/i/web/status/2130707248989307321</link>
+      <guid isPermaLink="false">1796835175769-official-x-model-posts-2-081f8d82</guid>
+      <pubDate>Wed, 09 Dec 2026 16:52:55 GMT</pubDate>
+      <description>Official AI lab posts on X (group 2): 1 entri model baru
+
+Ditambahkan: flux-3.1-video</description>
+    </item>
+    <item>
+      <title>Black Forest Labs/FLUX menambahkan flux-3.1-video</title>
+      <link>https://bfl.ai/pricing</link>
+      <guid isPermaLink="false">1796834410649-bfl-models-pricing-44b0af00</guid>
+      <pubDate>Wed, 09 Dec 2026 16:40:09 GMT</pubDate>
+      <description>Black Forest Labs official model pricing: 1 entri model baru
+
+Ditambahkan: flux-3.1-video</description>
+    </item>
+    <item>
+      <title>Halaman web baru ChatGPT/OpenAI</title>
+      <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+      <guid isPermaLink="false">1796833225021-blog-openai-75a78e76-new-page</guid>
+      <pubDate>Wed, 09 Dec 2026 16:20:24 GMT</pubDate>
+      <description>OpenAI News: halaman web baru</description>
+    </item>
+    <item>
+      <title>Halaman web baru Gemini</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research</link>
+      <guid isPermaLink="false">1796832683784-blog-google-ai-1172c71c-new-page</guid>
+      <pubDate>Wed, 09 Dec 2026 16:11:23 GMT</pubDate>
+      <description>Google AI Blog: halaman web baru</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan black-forest-labs/flux-3-1-video</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1796832119981-openrouter-models-b52145f6</guid>
+      <pubDate>Wed, 09 Dec 2026 16:01:58 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: black-forest-labs/flux-3-1-video</description>
+    </item>
+    <item>
+      <title>Mistral AI: 2 new model leaks</title>
+      <link>https://github.com/mistralai/mistral-vibe/blob/56f94359c8eceeb1480aed507d18c181400fbfb8/vibe/core/config/_retired_medium_3_5.py</link>
+      <guid isPermaLink="false">1796825972646-mistral-vibe-official-code-models-2a8a1176</guid>
+      <pubDate>Wed, 09 Dec 2026 14:19:29 GMT</pubDate>
+      <description>mistralai/mistral-vibe model references: 2 new model leaks
+
+Ditambahkan: mistral-medium-2604, mistral-medium-3</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added baai/hai</title>
+      <link>https://huggingface.co/baai/hai</link>
+      <guid isPermaLink="false">1796825817625-official-huggingface-new-models-2e73da79</guid>
+      <pubDate>Wed, 09 Dec 2026 14:16:57 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: baai/hai</description>
+    </item>
+    <item>
+      <title>Bocoran model LM Arena: seedream-5.5</title>
+      <link>https://arena.ai/</link>
+      <guid isPermaLink="false">1796825433656-arena-live-model-roster-8cfd1ce6</guid>
+      <pubDate>Wed, 09 Dec 2026 14:10:33 GMT</pubDate>
+      <description>Arena live selectable-model roster: 1 bocoran model baru
+
+Ditambahkan: seedream-5.5</description>
+    </item>
+    <item>
+      <title>LM Arena: 2 new model leaks</title>
+      <link>https://arena.ai/</link>
+      <guid isPermaLink="false">1796824878342-arena-live-model-roster-eb574b94</guid>
+      <pubDate>Wed, 09 Dec 2026 14:01:17 GMT</pubDate>
+      <description>Arena live selectable-model roster: 2 new model leaks
+
+Ditambahkan: hy4-flash, mistral-large-4-high</description>
+    </item>
+    <item>
+      <title>LM Arena: 4 new model leaks</title>
+      <link>https://arena.ai/</link>
+      <guid isPermaLink="false">1796824835386-arena-live-model-roster-bf1c3770</guid>
+      <pubDate>Wed, 09 Dec 2026 14:00:34 GMT</pubDate>
+      <description>Arena live selectable-model roster: 4 new model leaks
+
+Ditambahkan: gpt-image-2.5-flare, gpt-image-2.6-sunburst-(medium, grok-imagine-image-2.0, ideogram-4-6</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1796817999043-artificial-analysis-api-free-6084ab74</guid>
+      <pubDate>Wed, 09 Dec 2026 12:06:37 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>Alibaba Qwen menambahkan qwen-audio-3-1-tts-flash</title>
+      <link>https://docs.qwencloud.com/changelog/models</link>
+      <guid isPermaLink="false">1796815736069-qwencloud-model-changelog-a7a5fced</guid>
+      <pubDate>Wed, 09 Dec 2026 11:28:54 GMT</pubDate>
+      <description>Qwen Cloud model changelog: 1 entri model baru
+
+Ditambahkan: qwen-audio-3-1-tts-flash</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added tencent/wepocketmodel1.0-2b-mlx-4bit</title>
+      <link>https://huggingface.co/tencent/wepocketmodel1.0-2b-mlx-4bit</link>
+      <guid isPermaLink="false">1796809512197-official-huggingface-new-models-a1831eb7</guid>
+      <pubDate>Wed, 09 Dec 2026 09:45:12 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: tencent/wepocketmodel1.0-2b-mlx-4bit</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1796808019351-artificial-analysis-llm-leaderboard-c9a2c0f1</guid>
+      <pubDate>Wed, 09 Dec 2026 09:20:19 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 33 baris hasil benchmark ditambahkan, 32 dihapus</description>
+    </item>
+    <item>
+      <title>Bocoran model LM Arena: inkling-2-small</title>
+      <link>https://arena.ai/</link>
+      <guid isPermaLink="false">1796801961836-arena-live-model-roster-976f94bd</guid>
+      <pubDate>Wed, 09 Dec 2026 07:39:21 GMT</pubDate>
+      <description>Arena live selectable-model roster: 1 bocoran model baru
+
+Ditambahkan: inkling-2-small</description>
+    </item>
+    <item>
+      <title>Bocoran model LM Arena: inkling-2-mini</title>
+      <link>https://arena.ai/</link>
+      <guid isPermaLink="false">1796801818049-arena-live-model-roster-fde70e8d</guid>
+      <pubDate>Wed, 09 Dec 2026 07:36:57 GMT</pubDate>
+      <description>Arena live selectable-model roster: 1 bocoran model baru
+
+Ditambahkan: inkling-2-mini</description>
+    </item>
+    <item>
       <title>Hasil benchmark Artificial Analysis berubah</title>
       <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
       <guid isPermaLink="false">1796789182571-artificial-analysis-api-free-d26e39dd</guid>
@@ -224,214 +406,6 @@ Ditambahkan: gemini-nano-banana-3</description>
       <description>OpenRouter model catalog: 1 entri model baru
 
 Ditambahkan: meta/muse-ember-1.1:free</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan qwen/qwen3.8-27b:tee</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796745950247-openrouter-models-5d58e63c</guid>
-      <pubDate>Tue, 08 Dec 2026 16:05:47 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: qwen/qwen3.8-27b:tee</description>
-    </item>
-    <item>
-      <title>Meta menambahkan 2 models</title>
-      <link>https://x.com/i/web/status/2130332900449001661</link>
-      <guid isPermaLink="false">1796745922667-official-x-model-posts-2-df8dc196</guid>
-      <pubDate>Tue, 08 Dec 2026 16:05:22 GMT</pubDate>
-      <description>Official AI lab posts on X (group 2): 2 entri model baru
-
-Ditambahkan: muse-ember-1.0, muse-ember-1.1</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1796745617552-artificial-analysis-llm-leaderboard-40fdbfe5</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:16 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 63 baris hasil benchmark ditambahkan, 64 dihapus</description>
-    </item>
-    <item>
-      <title>Gemini menambahkan gemini-nano-banana-3</title>
-      <link>https://ai.google.dev/gemini-api/docs/models</link>
-      <guid isPermaLink="false">1796745607332-gemini-api-models-be643370</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:07 GMT</pubDate>
-      <description>Gemini API models: 1 entri model baru
-
-Ditambahkan: gemini-nano-banana-3</description>
-    </item>
-    <item>
-      <title>Meta menambahkan muse-ember-1.1</title>
-      <link>https://api.meta.ai/v1/models</link>
-      <guid isPermaLink="false">1796745083089-meta-model-api-live-models-cb52f1ee</guid>
-      <pubDate>Tue, 08 Dec 2026 15:51:22 GMT</pubDate>
-      <description>Meta Model API live models: 1 entri model baru
-
-Ditambahkan: muse-ember-1.1</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan 2 models</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796745002020-openrouter-models-c4497d49</guid>
-      <pubDate>Tue, 08 Dec 2026 15:49:59 GMT</pubDate>
-      <description>OpenRouter model catalog: 2 entri model baru
-
-Ditambahkan: google/gemma-4-31b-it:tee, qwen/qwen3.6-27b:tee</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan qwen/qwen3.5-27b:tee</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796744142971-openrouter-models-c01ab065</guid>
-      <pubDate>Tue, 08 Dec 2026 15:35:39 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: qwen/qwen3.5-27b:tee</description>
-    </item>
-    <item>
-      <title>Halaman web baru Microsoft</title>
-      <link>https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development</link>
-      <guid isPermaLink="false">1796743878867-microsoft-ai-news-sitemap-5a97352e-new-page</guid>
-      <pubDate>Tue, 08 Dec 2026 15:31:18 GMT</pubDate>
-      <description>Microsoft AI newsroom: halaman web baru</description>
-    </item>
-    <item>
-      <title>Image, video &amp; audio labs menambahkan s4</title>
-      <link>https://fish.audio/blog/</link>
-      <guid isPermaLink="false">1796741504270-fish-audio-blog-3f741d29</guid>
-      <pubDate>Tue, 08 Dec 2026 14:51:43 GMT</pubDate>
-      <description>Fish Audio blog: 1 entri model baru
-
-Ditambahkan: s4</description>
-    </item>
-    <item>
-      <title>Alibaba Qwen menambahkan qwen3-7-text-embedding</title>
-      <link>https://docs.qwencloud.com/changelog/models</link>
-      <guid isPermaLink="false">1796739587280-qwencloud-model-changelog-f54c2495</guid>
-      <pubDate>Tue, 08 Dec 2026 14:19:46 GMT</pubDate>
-      <description>Qwen Cloud model changelog: 1 entri model baru
-
-Ditambahkan: qwen3-7-text-embedding</description>
-    </item>
-    <item>
-      <title>Halaman web baru ChatGPT/OpenAI</title>
-      <link>https://openai.com/index/millennium-expands-openai-access</link>
-      <guid isPermaLink="false">1796737167506-blog-openai-4da00655-new-page</guid>
-      <pubDate>Tue, 08 Dec 2026 13:39:25 GMT</pubDate>
-      <description>OpenAI News: halaman web baru</description>
-    </item>
-    <item>
-      <title>Alibaba Qwen menambahkan 5 models</title>
-      <link>https://docs.qwencloud.com/changelog/models</link>
-      <guid isPermaLink="false">1796734964764-qwencloud-model-changelog-854f4ce4</guid>
-      <pubDate>Tue, 08 Dec 2026 13:02:43 GMT</pubDate>
-      <description>Qwen Cloud model changelog: 5 entri model baru
-
-Ditambahkan: qwen-audio-3-1-understanding, qwen-audio-3.1-understanding, qwen-image-3-0-pro, qwen3-7-plus, qwen3-8-flash</description>
-    </item>
-    <item>
-      <title>Mistral AI menambahkan 2 models</title>
-      <link>https://docs.mistral.ai/models</link>
-      <guid isPermaLink="false">1796733600121-mistral-models-docs-39e2765a</guid>
-      <pubDate>Tue, 08 Dec 2026 12:39:55 GMT</pubDate>
-      <description>Mistral model docs: 2 entri model baru
-
-Ditambahkan: codestral-25.01</description>
-    </item>
-    <item>
-      <title>Alibaba Qwen menambahkan qwen-audio-3.1-understanding</title>
-      <link>https://help.aliyun.com/zh/model-studio/newly-released-models</link>
-      <guid isPermaLink="false">1796732703786-qwen-cn-newly-released-models-5ddaef33</guid>
-      <pubDate>Tue, 08 Dec 2026 12:25:00 GMT</pubDate>
-      <description>Alibaba Model Studio (CN) newly released models: 1 entri model baru
-
-Ditambahkan: qwen-audio-3.1-understanding</description>
-    </item>
-    <item>
-      <title>Alibaba Qwen menambahkan qwen-audio-3.1-understanding</title>
-      <link>https://help.aliyun.com/en/model-studio/model-pricing</link>
-      <guid isPermaLink="false">1796732696793-qwen-model-pricing-docs-515a8634</guid>
-      <pubDate>Tue, 08 Dec 2026 12:24:54 GMT</pubDate>
-      <description>Alibaba Model Studio model catalog: 1 entri model baru
-
-Ditambahkan: qwen-audio-3.1-understanding</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan amazon/ergo-1.0:tee</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796731430195-openrouter-models-0044d74a</guid>
-      <pubDate>Tue, 08 Dec 2026 12:03:48 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: amazon/ergo-1.0:tee</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan google/gemma-4-31b-it:tee</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796731313971-openrouter-models-e647b056</guid>
-      <pubDate>Tue, 08 Dec 2026 12:01:52 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: google/gemma-4-31b-it:tee</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): deepseek-v4.1-flash</title>
-      <link>https://github.com/openclaw/openclaw/releases</link>
-      <guid isPermaLink="false">1796726132738-openclaw-github-releases-0f8504df</guid>
-      <pubDate>Tue, 08 Dec 2026 10:35:32 GMT</pubDate>
-      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: deepseek-v4.1-flash</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1796712715362-models-dev-commits-c8901a1c</guid>
-      <pubDate>Tue, 08 Dec 2026 06:51:54 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: claude-opus-5.5, deepseek-v4.1-flash-value, glm-5.3-flash-ultra, qwen3.8-27b</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan 2 models</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796709539028-openrouter-models-d0c77f5c</guid>
-      <pubDate>Tue, 08 Dec 2026 05:58:56 GMT</pubDate>
-      <description>OpenRouter model catalog: 2 entri model baru
-
-Ditambahkan: cohere/transcribe-2, cohere/transcribe-2-nano</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): claude-sonnet-5.5</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1796707297119-models-dev-commits-ebd3a1ed</guid>
-      <pubDate>Tue, 08 Dec 2026 05:21:36 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: claude-sonnet-5.5</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): qwen-audio-3.1</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1796705490340-models-dev-commits-90ef7c40</guid>
-      <pubDate>Tue, 08 Dec 2026 04:51:29 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: qwen-audio-3.1</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
-      <guid isPermaLink="false">1796702743826-artificial-analysis-api-free-5330862b</guid>
-      <pubDate>Tue, 08 Dec 2026 04:05:42 GMT</pubDate>
-      <description>Artificial Analysis API free LLM data: 3 baris hasil benchmark ditambahkan, 1 dihapus</description>
-    </item>
-    <item>
-      <title>Gemini code reference: gemini-3</title>
-      <link>https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.26-5842117080252416/linux-arm/cli_linux_arm64.tar.gz</link>
-      <guid isPermaLink="false">1796702015105-google-antigravity-cli-models-5c05947f</guid>
-      <pubDate>Tue, 08 Dec 2026 03:53:17 GMT</pubDate>
-      <description>Google Antigravity CLI model strings: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gemini-3</description>
     </item>
   </channel>
 </rss>
