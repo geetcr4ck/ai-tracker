@@ -6,6 +6,180 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>inclusionAI (Ant Ling/Ring) menambahkan ring-2</title>
+      <link>https://developer.ant-ling.com/en/docs/models/ming</link>
+      <guid isPermaLink="false">1796893142175-inclusionai-ming-models-docs-abf0110a</guid>
+      <pubDate>Thu, 10 Dec 2026 08:59:00 GMT</pubDate>
+      <description>inclusionAI Ming models docs: 1 entri model baru
+
+Ditambahkan: ring-2</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1796892315091-models-dev-commits-28a614f4</guid>
+      <pubDate>Thu, 10 Dec 2026 08:45:14 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-nano-banana-2.1.toml, gemini-nano-banana-3</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: gemini-nano-banana-3</title>
+      <link>https://github.com/anomalyco/models.dev/blob/839f916138b013b1b1d91050ede9190e11331275/providers/opencode/models/gemini-nano-banana-3.toml</link>
+      <guid isPermaLink="false">1796892304594-models-dev-file-diffs-eb68f29a</guid>
+      <pubDate>Thu, 10 Dec 2026 08:45:04 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: gemini-nano-banana-3</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added sensenova/sensenova-realita-v1.0</title>
+      <link>https://huggingface.co/sensenova/sensenova-realita-v1.0</link>
+      <guid isPermaLink="false">1796891759306-official-huggingface-lab-rotation-d9f6eb56</guid>
+      <pubDate>Thu, 10 Dec 2026 08:35:59 GMT</pubDate>
+      <description>Official lab Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: sensenova/sensenova-realita-v1.0</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added baai/verdiwm</title>
+      <link>https://huggingface.co/baai/verdiwm</link>
+      <guid isPermaLink="false">1796885899436-official-huggingface-new-models-b9653f09</guid>
+      <pubDate>Thu, 10 Dec 2026 06:58:19 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: baai/verdiwm</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 4 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/2d025d44ec8ccd95ff016405773480076dce7609/providers/llmgateway-providers/models/consensusprotocol/deepseek-v4.1-flash-1017.toml</link>
+      <guid isPermaLink="false">1796885098769-models-dev-file-diffs-e634cc29</guid>
+      <pubDate>Thu, 10 Dec 2026 06:44:58 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 4 new model leaks
+
+Ditambahkan: consensusprotocol/deepseek-v4.1-flash-1017, consensusprotocol/deepseek-v4.1-flash-latest, dealignai/qwen4-35b-a3b-abliterated, nodecode/cyber-v1</description>
+    </item>
+    <item>
+      <title>Meituan LongCat menambahkan meituan-longcat/vgr-searcher-9b</title>
+      <link>https://huggingface.co/meituan-longcat/vgr-searcher-9b</link>
+      <guid isPermaLink="false">1796883441493-longcat-official-model-weights-d86c4984</guid>
+      <pubDate>Thu, 10 Dec 2026 06:17:21 GMT</pubDate>
+      <description>Meituan LongCat official model weights: 1 entri model baru
+
+Ditambahkan: meituan-longcat/vgr-searcher-9b</description>
+    </item>
+    <item>
+      <title>Tencent Hunyuan/Hy menambahkan 5 models</title>
+      <link>https://huggingface.co/tencent/wemm-embedding-omni-0.9b</link>
+      <guid isPermaLink="false">1796879918769-tencent-official-model-weights-47d4a6e1</guid>
+      <pubDate>Thu, 10 Dec 2026 05:18:38 GMT</pubDate>
+      <description>Tencent Hy official model weights: 5 entri model baru
+
+Ditambahkan: tencent/wemm-embedding-omni-0.9b, tencent/wemm-embedding-omni-35b-a3b, tencent/wemm-embedding-omni-3b, tencent/wemm-embedding-omni-5b, tencent/wemm-embedding-omni-9b</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1796875632868-artificial-analysis-api-free-b6e6e678</guid>
+      <pubDate>Thu, 10 Dec 2026 04:07:11 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 4 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/9f1837d40be295717833cca5f3baf2d478f4e38b/providers/kenari/models/mimo-v2-6-flash.toml</link>
+      <guid isPermaLink="false">1796875430298-models-dev-file-diffs-fb4f98cb</guid>
+      <pubDate>Thu, 10 Dec 2026 04:03:49 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: mimo-v2-6-flash, muse-ember-1-1:free</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://downloads.factory.ai/factory-cli/releases/1.31.0/linux/x64/droid</link>
+      <guid isPermaLink="false">1796874112839-factory-droid-registry-fee9f4ee</guid>
+      <pubDate>Thu, 10 Dec 2026 03:41:47 GMT</pubDate>
+      <description>Factory Droid packaged model registry: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-nano-banana-2.1, gemini-nano-banana-3</description>
+    </item>
+    <item>
+      <title>Meituan LongCat menambahkan 2 models</title>
+      <link>https://huggingface.co/meituan-longcat/longcat-audiodit2-ar-2.5b</link>
+      <guid isPermaLink="false">1796872129270-longcat-official-model-weights-b08f83af</guid>
+      <pubDate>Thu, 10 Dec 2026 03:08:49 GMT</pubDate>
+      <description>Meituan LongCat official model weights: 2 entri model baru
+
+Ditambahkan: meituan-longcat/longcat-audiodit2-ar-2.5b, meituan-longcat/longcat-audiodit2-nar-3.5b</description>
+    </item>
+    <item>
+      <title>Bocoran model Gemini: gemini-transcribe-1</title>
+      <link>https://console.cloud.google.com/iam-admin/quotas</link>
+      <guid isPermaLink="false">1796868892841-google-cloud-gemini-api-quotas-5ab701d6</guid>
+      <pubDate>Thu, 10 Dec 2026 02:14:52 GMT</pubDate>
+      <description>Google Cloud Gemini API quotas: 1 bocoran model baru
+
+Ditambahkan: gemini-transcribe-1, gemini-transcribe-live-1</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1796862213474-artificial-analysis-llm-leaderboard-533a9ff4</guid>
+      <pubDate>Thu, 10 Dec 2026 00:23:33 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 94 baris hasil benchmark ditambahkan, 90 dihapus</description>
+    </item>
+    <item>
+      <title>Gemini code reference: gemini-nano-banana-3</title>
+      <link>https://unpkg.com/@google/genai@3.9.0/dist/web/web.d.ts</link>
+      <guid isPermaLink="false">1796861933162-google-genai-js-models-fdfd74d4</guid>
+      <pubDate>Thu, 10 Dec 2026 00:18:51 GMT</pubDate>
+      <description>Google GenAI JS: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-nano-banana-3</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): haiku-5-5</title>
+      <link>https://registry.npmjs.org/@github/copilot-linux-x64/-/copilot-linux-x64-1.0.125-0.tgz</link>
+      <guid isPermaLink="false">1796860867530-github-copilot-native-models-6df95031</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:44 GMT</pubDate>
+      <description>GitHub Copilot CLI build diffs: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: haiku-5-5</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): gemini-2.5-flash</title>
+      <link>https://github.com/openclaw/openclaw/releases</link>
+      <guid isPermaLink="false">1796860696125-openclaw-github-releases-7ea734a4</guid>
+      <pubDate>Wed, 09 Dec 2026 23:58:15 GMT</pubDate>
+      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-2.5-flash</description>
+    </item>
+    <item>
+      <title>Grok/xAI menambahkan grok-4</title>
+      <link>https://docs.x.ai/docs/overview</link>
+      <guid isPermaLink="false">1796860331621-xai-docs-overview-da831d48</guid>
+      <pubDate>Wed, 09 Dec 2026 23:52:11 GMT</pubDate>
+      <description>xAI docs overview: 1 entri model baru
+
+Ditambahkan: grok-4</description>
+    </item>
+    <item>
+      <title>LM Arena: 3 new model leaks</title>
+      <link>https://arena.ai/</link>
+      <guid isPermaLink="false">1796859763480-arena-live-model-roster-35f81986</guid>
+      <pubDate>Wed, 09 Dec 2026 23:42:43 GMT</pubDate>
+      <description>Arena live selectable-model roster: 3 new model leaks
+
+Ditambahkan: flux-3.1-image, gpt-image-2.6-flare-(medium, recraft-v4.1-flash-v2</description>
+    </item>
+    <item>
+      <title>Halaman web baru Gemini</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</link>
+      <guid isPermaLink="false">1796855605933-blog-google-ai-4df1b84d-new-page</guid>
+      <pubDate>Wed, 09 Dec 2026 22:33:25 GMT</pubDate>
+      <description>Google AI Blog: halaman web baru</description>
+    </item>
+    <item>
       <title>Halaman web baru ChatGPT/OpenAI</title>
       <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
       <guid isPermaLink="false">1796851340207-blog-openai-2b11e3ce-new-page</guid>
@@ -252,160 +426,6 @@ Ditambahkan: gpt-6.2-astra, gpt-6.2-sol</description>
       <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
 
 Ditambahkan: meta/muse-ember-1.1</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
-      <guid isPermaLink="false">1796760373156-artificial-analysis-api-free-93e08400</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:12 GMT</pubDate>
-      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan meta/muse-ember-1.1</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796759676402-openrouter-models-531967da</guid>
-      <pubDate>Tue, 08 Dec 2026 19:54:34 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: meta/muse-ember-1.1</description>
-    </item>
-    <item>
-      <title>Image, video &amp; audio labs menambahkan meshy-7.5</title>
-      <link>https://api.fal.ai/v1/models</link>
-      <guid isPermaLink="false">1796758992011-fal-media-models-a7e95391</guid>
-      <pubDate>Tue, 08 Dec 2026 19:41:41 GMT</pubDate>
-      <description>fal.ai model list (image, video and audio labs): 1 entri model baru
-
-Ditambahkan: meshy-7.5</description>
-    </item>
-    <item>
-      <title>Halaman web baru Claude</title>
-      <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
-      <guid isPermaLink="false">1796756628802-blog-anthropic-research-644ffd3e-new-page</guid>
-      <pubDate>Tue, 08 Dec 2026 19:03:48 GMT</pubDate>
-      <description>Anthropic Research: halaman web baru</description>
-    </item>
-    <item>
-      <title>Katalog model berubah: added nvidia/egohand-v2-ea</title>
-      <link>https://huggingface.co/nvidia/egohand-v2-ea</link>
-      <guid isPermaLink="false">1796755870221-official-huggingface-new-models-7c94703d</guid>
-      <pubDate>Tue, 08 Dec 2026 18:51:09 GMT</pubDate>
-      <description>Official vendor Hugging Face repositories: 1 entri model baru
-
-Ditambahkan: nvidia/egohand-v2-ea</description>
-    </item>
-    <item>
-      <title>Katalog model berubah: added nvidia/egohand-v2</title>
-      <link>https://huggingface.co/nvidia/egohand-v2</link>
-      <guid isPermaLink="false">1796755661132-official-huggingface-new-models-9387b4a3</guid>
-      <pubDate>Tue, 08 Dec 2026 18:47:40 GMT</pubDate>
-      <description>Official vendor Hugging Face repositories: 1 entri model baru
-
-Ditambahkan: nvidia/egohand-v2</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): pruna/p-image-edit-lora</title>
-      <link>https://github.com/cloudflare/cloudflare-docs/blob/1df8eac3b9b061e1a54ca1a9a8fcdb582f9f4670/src/content/catalog-models/pruna-p-image-edit-lora.json</link>
-      <guid isPermaLink="false">1796754463139-cloudflare-gateway-catalog-241cee45</guid>
-      <pubDate>Tue, 08 Dec 2026 18:27:41 GMT</pubDate>
-      <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: pruna/p-image-edit-lora</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/cloudflare/cloudflare-docs/blob/a39936fb1a34c98c9893cae89f5d82c7965c3fc1/src/content/catalog-models/recraft-ai-recraft-creative-upscale.json</link>
-      <guid isPermaLink="false">1796754153447-cloudflare-gateway-catalog-a96373ad</guid>
-      <pubDate>Tue, 08 Dec 2026 18:22:31 GMT</pubDate>
-      <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: recraft-ai/recraft-creative-upscale, recraft-ai/recraft-crisp-upscale, recraft-ai/recraft-v3-svg</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): recraft-ai/recraft-20b-svg</title>
-      <link>https://github.com/cloudflare/cloudflare-docs/blob/4423e752719edfa16679289f8fe42810abae3b25/src/content/catalog-models/recraft-ai-recraft-20b-svg.json</link>
-      <guid isPermaLink="false">1796754028079-cloudflare-gateway-catalog-2bc057cf</guid>
-      <pubDate>Tue, 08 Dec 2026 18:20:25 GMT</pubDate>
-      <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: recraft-ai/recraft-20b-svg</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): minimax/m4</title>
-      <link>https://github.com/cloudflare/cloudflare-docs/blob/a5bb7727348b45419bc131c424ca241ce7d0749a/src/content/catalog-models/minimax-m4.json</link>
-      <guid isPermaLink="false">1796753840006-cloudflare-gateway-catalog-b93ba452</guid>
-      <pubDate>Tue, 08 Dec 2026 18:17:18 GMT</pubDate>
-      <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: minimax/m4</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): deepseek-v4</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1796750996909-models-dev-commits-6d3d347b</guid>
-      <pubDate>Tue, 08 Dec 2026 17:29:56 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: deepseek-v4</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): mimo-v2.6-pro</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1796750095077-models-dev-commits-4a16d039</guid>
-      <pubDate>Tue, 08 Dec 2026 17:14:54 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: mimo-v2.6-pro</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</link>
-      <guid isPermaLink="false">1796749836894-blog-deepmind-889c4201-new-page</guid>
-      <pubDate>Tue, 08 Dec 2026 17:10:36 GMT</pubDate>
-      <description>Google DeepMind Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan google/gemini-nano-banana-3</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796749549781-openrouter-models-5f2fcd0a</guid>
-      <pubDate>Tue, 08 Dec 2026 17:05:48 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: google/gemini-nano-banana-3</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1796748076986-artificial-analysis-llm-leaderboard-bac0d692</guid>
-      <pubDate>Tue, 08 Dec 2026 16:41:16 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 80 baris hasil benchmark ditambahkan, 81 dihapus</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: muse-ember-1.1</title>
-      <link>https://artificialanalysis.ai/models/muse-ember-1-1</link>
-      <guid isPermaLink="false">1796747908736-artificial-analysis-model-discovery-0a23e256</guid>
-      <pubDate>Tue, 08 Dec 2026 16:38:27 GMT</pubDate>
-      <description>Artificial Analysis new model listings: 1 bocoran model baru
-
-Ditambahkan: muse-ember-1.1</description>
-    </item>
-    <item>
-      <title>Bocoran model Gemini: gemini-nano-banana-3</title>
-      <link>https://aistudio.google.com/</link>
-      <guid isPermaLink="false">1796747297412-google-ai-studio-app-models-bdb7b427</guid>
-      <pubDate>Tue, 08 Dec 2026 16:28:16 GMT</pubDate>
-      <description>Google AI Studio bundle models: 1 bocoran model baru
-
-Ditambahkan: gemini-nano-banana-3</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan meta/muse-ember-1.1:free</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1796746795588-openrouter-models-8eb5a092</guid>
-      <pubDate>Tue, 08 Dec 2026 16:19:54 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: meta/muse-ember-1.1:free</description>
     </item>
   </channel>
 </rss>
