@@ -6,6 +6,208 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1797070126603-artificial-analysis-api-free-e80469ee</guid>
+      <pubDate>Sat, 12 Dec 2026 10:08:45 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan, 1 dihapus</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1797058515415-artificial-analysis-llm-leaderboard-592ada2a</guid>
+      <pubDate>Sat, 12 Dec 2026 06:55:15 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 71 baris hasil benchmark ditambahkan, 70 dihapus</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: mistral/glm-5.4</title>
+      <link>https://github.com/anomalyco/models.dev/blob/684c6c62f511b68b4af3f65ce3f0d37503f84a64/providers/llmgateway-providers/models/mistral/glm-5.4.toml</link>
+      <guid isPermaLink="false">1797057630094-models-dev-file-diffs-590c8d93</guid>
+      <pubDate>Sat, 12 Dec 2026 06:40:29 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: mistral/glm-5.4</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/7d8b4ab993ac610a33f011a721fc11622c7ec76d/providers/thinkingmachines/models/thinkingmachines/Inkling-2-Mini-Base.toml</link>
+      <guid isPermaLink="false">1797049449235-models-dev-file-diffs-7f9aceec</guid>
+      <pubDate>Sat, 12 Dec 2026 04:24:08 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: thinkingmachines/inkling-2-mini-base, thinkingmachines/inkling-2-mini-base:peft:262144</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): gpt-6.2</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797049439305-models-dev-commits-fedc2a5a</guid>
+      <pubDate>Sat, 12 Dec 2026 04:23:59 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gpt-6.2</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/openclaw/openclaw/releases</link>
+      <guid isPermaLink="false">1797047622903-openclaw-github-releases-005debad</guid>
+      <pubDate>Sat, 12 Dec 2026 03:53:42 GMT</pubDate>
+      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gpt-4.1, gpt-6.2, gpt-6.3-astra</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1797045114754-artificial-analysis-llm-leaderboard-59159c23</guid>
+      <pubDate>Sat, 12 Dec 2026 03:11:54 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 66 baris hasil benchmark ditambahkan, 67 dihapus</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: deepseek-v4.1-flash-fast</title>
+      <link>https://github.com/anomalyco/models.dev/blob/fb49b6429f3f1fbf2dd4945c589d73752f1f310c/providers/opencode-go/models/deepseek-v4.1-flash-fast.toml</link>
+      <guid isPermaLink="false">1797044553046-models-dev-file-diffs-1a24965b</guid>
+      <pubDate>Sat, 12 Dec 2026 03:02:32 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: deepseek-v4.1-flash-fast</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1797041312161-artificial-analysis-api-free-186c5edc</guid>
+      <pubDate>Sat, 12 Dec 2026 02:08:30 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 8 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 6 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/fdbe92ee73c63984507e3ae09e4d36bdcae605ed/providers/cloudflare-ai-gateway/models/openai/gpt-6.3-astra.toml</link>
+      <guid isPermaLink="false">1797032560998-models-dev-file-diffs-41494ce0</guid>
+      <pubDate>Fri, 11 Dec 2026 23:42:40 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 6 new model leaks
+
+Ditambahkan: cloudflare/clef-2, nvidia/nemotron-3.5-embed-1b, nvidia/nemotron-3.5-rerank-8b, openai-gpt-63-astra, openai/gpt-6.3-astra, openai/gpt-6.3-astra-fast</description>
+    </item>
+    <item>
+      <title>Codex code reference: gpt-6.3-astra</title>
+      <link>https://www.npmjs.com/package/@openai/codex/v/0.177.3-linux-x64</link>
+      <guid isPermaLink="false">1797032329485-codex-cli-npm-models-1b7fda02</guid>
+      <pubDate>Fri, 11 Dec 2026 23:38:32 GMT</pubDate>
+      <description>Codex CLI npm builds: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gpt-6.3-astra</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1797032072853-artificial-analysis-llm-leaderboard-bcc693c6</guid>
+      <pubDate>Fri, 11 Dec 2026 23:34:32 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 67 baris hasil benchmark ditambahkan, 66 dihapus</description>
+    </item>
+    <item>
+      <title>Thinking Machines code reference: inkling-2-mini-base</title>
+      <link>https://github.com/thinking-machines-lab/tinker-cookbook/blob/9b97b6d41f96c8883346e89a9abf0e760dd84c1c/tinker_cookbook/model_info.py</link>
+      <guid isPermaLink="false">1797027949485-thinking-machines-official-code-models-1a0c5004</guid>
+      <pubDate>Fri, 11 Dec 2026 22:25:48 GMT</pubDate>
+      <description>Thinking Machines Tinker cookbook model references: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: inkling-2-mini-base</description>
+    </item>
+    <item>
+      <title>Halaman web baru Thinking Machines</title>
+      <link>https://thinkingmachines.ai/news/inkling-2-mini-base</link>
+      <guid isPermaLink="false">1797027576507-blog-thinking-machines-news-da6e8f3b-new-page</guid>
+      <pubDate>Fri, 11 Dec 2026 22:19:36 GMT</pubDate>
+      <description>Thinking Machines News: halaman web baru</description>
+    </item>
+    <item>
+      <title>Thinking Machines menambahkan inkling-2-mini</title>
+      <link>https://x.com/i/web/status/2131512385060155713</link>
+      <guid isPermaLink="false">1797027141351-official-x-model-posts-b2f8999a</guid>
+      <pubDate>Fri, 11 Dec 2026 22:12:21 GMT</pubDate>
+      <description>Official AI lab posts on X: 1 entri model baru
+
+Ditambahkan: inkling-2-mini</description>
+    </item>
+    <item>
+      <title>Thinking Machines menambahkan inkling-2</title>
+      <link>https://thinkingmachines.ai/news/inkling-2-mini-base</link>
+      <guid isPermaLink="false">1797027094941-thinking-machines-model-announcements-c709e924-model-page-release</guid>
+      <pubDate>Fri, 11 Dec 2026 22:11:34 GMT</pubDate>
+      <description>Thinking Machines official model announcements: 1 entri model baru
+
+Ditambahkan: inkling-2</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan nvidia/nemotron-3.5-embed-1b</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797027034419-openrouter-models-3039c9cb</guid>
+      <pubDate>Fri, 11 Dec 2026 22:10:31 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: nvidia/nemotron-3.5-embed-1b</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan cloudflare/clef-2</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797026328636-openrouter-models-3284e3e5</guid>
+      <pubDate>Fri, 11 Dec 2026 21:58:45 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: cloudflare/clef-2</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI menambahkan 3 models</title>
+      <link>https://developers.openai.com/api/docs/changelog</link>
+      <guid isPermaLink="false">1797024183526-openai-api-changelog-ca44f879</guid>
+      <pubDate>Fri, 11 Dec 2026 21:23:03 GMT</pubDate>
+      <description>OpenAI API changelog: 3 entri model baru
+
+Ditambahkan: gpt-6-luna-healthcare, gpt-6.1-terra-healthcare, gpt-6.3-astra-healthcare</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added nvidia/egohand-v2-ea</title>
+      <link>https://huggingface.co/nvidia/egohand-v2-ea</link>
+      <guid isPermaLink="false">1797021999834-official-huggingface-new-models-7da540c5</guid>
+      <pubDate>Fri, 11 Dec 2026 20:46:39 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: nvidia/egohand-v2-ea</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added nvidia/nv-kermt-70m-v2-1</title>
+      <link>https://huggingface.co/nvidia/nv-kermt-70m-v2-1</link>
+      <guid isPermaLink="false">1797021594070-official-huggingface-new-models-7da540c5</guid>
+      <pubDate>Fri, 11 Dec 2026 20:39:53 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: nvidia/nv-kermt-70m-v2-1</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1797021575391-artificial-analysis-llm-leaderboard-59159c23</guid>
+      <pubDate>Fri, 11 Dec 2026 20:39:35 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 135 baris hasil benchmark ditambahkan, 140 dihapus</description>
+    </item>
+    <item>
+      <title>Codex code reference: model identifiers</title>
+      <link>https://unpkg.com/openai@7.73.0/src/resources/shared.ts</link>
+      <guid isPermaLink="false">1797021336355-openai-sdk-package-models-cf262b2b</guid>
+      <pubDate>Fri, 11 Dec 2026 20:35:35 GMT</pubDate>
+      <description>OpenAI SDK release/prerelease artifacts: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gpt-6-luna-healthcare, gpt-6.1-terra-healthcare, gpt-6.3-astra, gpt-6.3-astra-healthcare</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): haiku-4-5</title>
+      <link>https://registry.npmjs.org/@github/copilot-linux-x64/-/copilot-linux-x64-1.0.126-0.tgz</link>
+      <guid isPermaLink="false">1797021073101-github-copilot-native-models-9df8f7f2</guid>
+      <pubDate>Fri, 11 Dec 2026 20:30:55 GMT</pubDate>
+      <description>GitHub Copilot CLI build diffs: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: haiku-4-5</description>
+    </item>
+    <item>
       <title>Katalog model berubah (referensi kode): openai/gpt-6.3-astra</title>
       <link>https://github.com/cloudflare/cloudflare-docs/blob/6874ce41ec5635d6e3f5f5517750cb73ac3948df/src/content/catalog-models/openai-gpt-6.3-astra.json</link>
       <guid isPermaLink="false">1797020492118-cloudflare-gateway-catalog-f9bddf38</guid>
@@ -224,214 +426,6 @@ Ditambahkan: gpt-6.3-astra</description>
       <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
 
 Ditambahkan: black-forest-labs/flux-1.1-pro</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 5 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/ef70b863e92afedcb94d9625b0c41b3ad8f30494/providers/kilo/models/prism-ml/ternary-bonsai-2-27b.toml</link>
-      <guid isPermaLink="false">1797014284625-models-dev-file-diffs-226b5336</guid>
-      <pubDate>Fri, 11 Dec 2026 18:38:03 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 5 new model leaks
-
-Ditambahkan: corvex-ai/deepseek-v4.1-flash-1017, corvex-ai/deepseek-v4.1-flash-latest, meta/llama-guard-4-12b, prism-ml/ternary-bonsai-2-27b, prism-ml/ternary-bonsai-2-9b</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: @cf/cloudflare/clef-2</title>
-      <link>https://github.com/anomalyco/models.dev/blob/00f7d5a292d9d532ee07361ed06af28b7bbe838c/providers/cloudflare-workers-ai/models/@cf/cloudflare/clef-2.toml</link>
-      <guid isPermaLink="false">1797013981272-models-dev-file-diffs-e6b7c5d9</guid>
-      <pubDate>Fri, 11 Dec 2026 18:33:00 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: @cf/cloudflare/clef-2</description>
-    </item>
-    <item>
-      <title>Cloudflare/Clef menambahkan cloudflare/clef-2</title>
-      <link>https://huggingface.co/cloudflare/clef-2</link>
-      <guid isPermaLink="false">1797013666253-cloudflare-official-model-weights-e739f79a</guid>
-      <pubDate>Fri, 11 Dec 2026 18:27:46 GMT</pubDate>
-      <description>Cloudflare official model weights: 1 entri model baru
-
-Ditambahkan: cloudflare/clef-2</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): gemini-4-argon</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797013344472-models-dev-commits-ca0b61f8</guid>
-      <pubDate>Fri, 11 Dec 2026 18:22:24 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gemini-4-argon</description>
-    </item>
-    <item>
-      <title>Bocoran model Gemini: gemini-3.5-flash-lite</title>
-      <link>https://gemini.google.com/app</link>
-      <guid isPermaLink="false">1797013054835-gemini-web-app-models-98476d22</guid>
-      <pubDate>Fri, 11 Dec 2026 18:17:30 GMT</pubDate>
-      <description>Gemini web app bundle models: 1 bocoran model baru
-
-Ditambahkan: gemini-3.5-flash-lite</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: meta/muse-ember-1.1</title>
-      <link>https://github.com/anomalyco/models.dev/blob/a9ffe346e0b8517d46fa03179b442ae258bb5fd1/providers/commandcode/models/meta/muse-ember-1.1.toml</link>
-      <guid isPermaLink="false">1797012432783-models-dev-file-diffs-8d5348ac</guid>
-      <pubDate>Fri, 11 Dec 2026 18:07:12 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: meta/muse-ember-1.1</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): kimi-k2.6</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797010820184-models-dev-commits-656827fc</guid>
-      <pubDate>Fri, 11 Dec 2026 17:40:19 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: kimi-k2.6</description>
-    </item>
-    <item>
-      <title>Katalog model berubah: added sensenova/mt-forcing</title>
-      <link>https://huggingface.co/sensenova/mt-forcing</link>
-      <guid isPermaLink="false">1797010809838-official-huggingface-new-models-5359f854</guid>
-      <pubDate>Fri, 11 Dec 2026 17:40:09 GMT</pubDate>
-      <description>Official vendor Hugging Face repositories: 1 entri model baru
-
-Ditambahkan: sensenova/mt-forcing</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): kimi-k2</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797010474037-models-dev-commits-5c8758a5</guid>
-      <pubDate>Fri, 11 Dec 2026 17:34:33 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: kimi-k2</description>
-    </item>
-    <item>
-      <title>Microsoft menambahkan microsoft-decision-1</title>
-      <link>https://commandline.microsoft.com/owning-the-learning-loop-continuous-improvement-down-to-the-weights</link>
-      <guid isPermaLink="false">1797010448298-microsoft-command-line-sitemap-699f308a-model-page</guid>
-      <pubDate>Fri, 11 Dec 2026 17:34:05 GMT</pubDate>
-      <description>Microsoft Command Line blog: 1 entri model baru
-
-Ditambahkan: microsoft-decision-1</description>
-    </item>
-    <item>
-      <title>Image, video &amp; audio labs announced ltx-2.5</title>
-      <link>https://x.com/i/web/status/2131437247836705133</link>
-      <guid isPermaLink="false">1797009219005-official-x-model-posts-4-2f47e7ec</guid>
-      <pubDate>Fri, 11 Dec 2026 17:13:38 GMT</pubDate>
-      <description>Official AI lab posts on X (group 4): 1 model announced
-
-Ditambahkan: ltx-2.5</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menghapus 10 models</title>
-      <link>https://api.openai.com/v1/models</link>
-      <guid isPermaLink="false">1797008764900-openai-api-models-54161d5b</guid>
-      <pubDate>Fri, 11 Dec 2026 17:06:04 GMT</pubDate>
-      <description>OpenAI API models: 10 removed model entries</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): gemini-3.5-flash-lite</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797003440846-models-dev-commits-ee41b579</guid>
-      <pubDate>Fri, 11 Dec 2026 15:37:20 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gemini-3.5-flash-lite</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: google/gemini-3.5-flash-lite</title>
-      <link>https://github.com/anomalyco/models.dev/blob/717d274e0aa6742644fd85077ef2299a56f9b512/providers/deepinfra/models/Qwen/Qwen4-35B-A3B.toml</link>
-      <guid isPermaLink="false">1797003430032-models-dev-file-diffs-25c449a7</guid>
-      <pubDate>Fri, 11 Dec 2026 15:37:09 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: google/gemini-3.5-flash-lite</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</link>
-      <guid isPermaLink="false">1797001372278-blog-deepmind-bbf98611-new-page</guid>
-      <pubDate>Fri, 11 Dec 2026 15:02:51 GMT</pubDate>
-      <description>Google DeepMind Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Alibaba Qwen menambahkan qwen-audio-3-0-asr-flash-streaming</title>
-      <link>https://docs.qwencloud.com/changelog/models</link>
-      <guid isPermaLink="false">1796993753263-qwencloud-model-changelog-cd9767b7</guid>
-      <pubDate>Fri, 11 Dec 2026 12:55:52 GMT</pubDate>
-      <description>Qwen Cloud model changelog: 1 entri model baru
-
-Ditambahkan: qwen-audio-3-0-asr-flash-streaming</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 12 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/5eace9e8bd1d117f0c05ca81a311f394a6ed0df6/providers/llmgateway-providers/models/baidu/ernie-5.5-flash-preview.toml</link>
-      <guid isPermaLink="false">1796992867714-models-dev-file-diffs-9b985d8d</guid>
-      <pubDate>Fri, 11 Dec 2026 12:41:06 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 12 new model leaks
-
-Ditambahkan: baidu/ernie-5.5-flash-preview, cloudflare/inkling-2-small, deepinfra/inkling-2-small, deepinfra/ling-3.2-flash, deepinfra/nemotron-3.5-super-vl, ernie-5.5-flash-preview, fireworks/inkling-2-small, ling-3.2-flash, nemotron-3.5-super-vl, reka-ai/inkling-2-small, together-ai/inkling-2-small, together-ai/nemotron-3.5-super-vl</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
-      <guid isPermaLink="false">1796983692843-artificial-analysis-api-free-408a29e0</guid>
-      <pubDate>Fri, 11 Dec 2026 10:08:11 GMT</pubDate>
-      <description>Artificial Analysis API free LLM data: 3 baris hasil benchmark ditambahkan</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): composer-2-5-fast</title>
-      <link>https://downloads.cursor.com/remote-releases/c46d33c724e6701d300a14fedf90b9b3af416370/vscode-reh-linux-x64.tar.gz</link>
-      <guid isPermaLink="false">1796978769936-cursor-remote-build-models-2d931074</guid>
-      <pubDate>Fri, 11 Dec 2026 08:46:04 GMT</pubDate>
-      <description>Cursor official build diffs: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: composer-2-5-fast</description>
-    </item>
-    <item>
-      <title>Katalog model berubah: added 2 models</title>
-      <link>https://huggingface.co/fishaudio/realtime1-mini-atd</link>
-      <guid isPermaLink="false">1796975634070-official-huggingface-new-models-e6f615f8</guid>
-      <pubDate>Fri, 11 Dec 2026 07:53:53 GMT</pubDate>
-      <description>Official vendor Hugging Face repositories: 2 entri model baru
-
-Ditambahkan: fishaudio/realtime1-mini-atd, fishaudio/realtime1-mini-thinker</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: aws-bedrock/mistral-large-2512</title>
-      <link>https://github.com/anomalyco/models.dev/blob/c904506e0d016e6cb41478f4ac286b8d833ceab2/providers/llmgateway-providers/models/aws-bedrock/mistral-large-2512.toml</link>
-      <guid isPermaLink="false">1796971594150-models-dev-file-diffs-a404b099</guid>
-      <pubDate>Fri, 11 Dec 2026 06:46:33 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: aws-bedrock/mistral-large-2512</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1796970879669-artificial-analysis-llm-leaderboard-e01e956a</guid>
-      <pubDate>Fri, 11 Dec 2026 06:34:39 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 46 baris hasil benchmark ditambahkan, 43 dihapus</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1796968549098-models-dev-commits-4d7cf1c6</guid>
-      <pubDate>Fri, 11 Dec 2026 05:55:48 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: claude-opus-5, claude-opus-5-thinking</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1796964934245-models-dev-commits-c3f55960</guid>
-      <pubDate>Fri, 11 Dec 2026 04:55:33 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gpt-6-cyber, gpt-6.2-pro</description>
     </item>
   </channel>
 </rss>
