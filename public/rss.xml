@@ -6,6 +6,47 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Image, video &amp; audio labs announced meshy-7.5</title>
+      <link>https://x.com/i/web/status/2132140291624992819</link>
+      <guid isPermaLink="false">1797176846903-official-x-model-posts-4-4d4ddbb7</guid>
+      <pubDate>Sun, 13 Dec 2026 15:47:26 GMT</pubDate>
+      <description>Official AI lab posts on X (group 4): 1 model announced
+
+Ditambahkan: meshy-7.5</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: sonic-3</title>
+      <link>https://github.com/anomalyco/models.dev/blob/5dbed87c3a9aa7d4bd3d5ff003e073df4e74e786/providers/opencode/models/sonic-3.toml</link>
+      <guid isPermaLink="false">1797160302646-models-dev-file-diffs-7871b123</guid>
+      <pubDate>Sun, 13 Dec 2026 11:11:42 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: sonic-3</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: kokoro-82m</title>
+      <link>https://github.com/anomalyco/models.dev/blob/c31330aceb181c996d140cdc88212b63ac271f1a/providers/opencode/models/kokoro-82m.toml</link>
+      <guid isPermaLink="false">1797159394144-models-dev-file-diffs-f8b8a045</guid>
+      <pubDate>Sun, 13 Dec 2026 10:56:33 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: kokoro-82m</description>
+    </item>
+    <item>
+      <title>Gemini menghapus 6 models</title>
+      <link>https://antigravity.google/docs/changelog</link>
+      <guid isPermaLink="false">1797152254847-google-antigravity-changelog-models-37695522</guid>
+      <pubDate>Sun, 13 Dec 2026 08:57:33 GMT</pubDate>
+      <description>Google Antigravity changelog: 6 removed model entries</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1797142163185-artificial-analysis-api-free-19e50493</guid>
+      <pubDate>Sun, 13 Dec 2026 06:09:22 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 2 baris hasil benchmark ditambahkan, 2 dihapus</description>
+    </item>
+    <item>
       <title>Model catalog changes: 4 new model leaks</title>
       <link>https://github.com/anomalyco/models.dev/blob/7c19fb989181a3f7a75eb3bc9dc24829a3826098/providers/vercel/models/assemblyai/tts-1.1.toml</link>
       <guid isPermaLink="false">1797123877810-models-dev-file-diffs-ffe8451a</guid>
@@ -323,117 +364,6 @@ Ditambahkan: haiku-4-5</description>
       <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
 
 Ditambahkan: openai/gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1797020352442-artificial-analysis-llm-leaderboard-0fe1b0a8</guid>
-      <pubDate>Fri, 11 Dec 2026 20:19:12 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 77 baris hasil benchmark ditambahkan, 76 dihapus</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan nvidia/nemotron-3.5-rerank-8b</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797019206595-openrouter-models-b860e657</guid>
-      <pubDate>Fri, 11 Dec 2026 20:00:03 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: nvidia/nemotron-3.5-rerank-8b</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan gpt-6.3-astra-healthcare</title>
-      <link>https://api.openai.com/v1/models</link>
-      <guid isPermaLink="false">1797019151193-openai-api-models-f65f3b24</guid>
-      <pubDate>Fri, 11 Dec 2026 19:59:10 GMT</pubDate>
-      <description>OpenAI API models: 1 entri model baru
-
-Ditambahkan: gpt-6.3-astra-healthcare</description>
-    </item>
-    <item>
-      <title>Halaman web baru ChatGPT/OpenAI</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-      <guid isPermaLink="false">1797019122404-blog-openai-66f1b167-new-page</guid>
-      <pubDate>Fri, 11 Dec 2026 19:58:41 GMT</pubDate>
-      <description>OpenAI News: halaman web baru</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan gpt-6.3-astra</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-      <guid isPermaLink="false">1797019061755-openai-news-rss-6dc064e4-model-page</guid>
-      <pubDate>Fri, 11 Dec 2026 19:57:41 GMT</pubDate>
-      <description>OpenAI News RSS: 1 entri model baru
-
-Ditambahkan: gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan 2 models</title>
-      <link>https://api.openai.com/v1/models</link>
-      <guid isPermaLink="false">1797018617218-openai-api-models-44d2987a</guid>
-      <pubDate>Fri, 11 Dec 2026 19:50:16 GMT</pubDate>
-      <description>OpenAI API models: 2 entri model baru
-
-Ditambahkan: gpt-6-luna-healthcare, gpt-6.1-terra-healthcare</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: grok-voice-tts-1.0</title>
-      <link>https://github.com/anomalyco/models.dev/blob/6bcd1087764af61ee844a540243ac5b49ea48d2d/providers/opencode/models/gpt-6.3-astra.toml</link>
-      <guid isPermaLink="false">1797018552033-models-dev-file-diffs-8cb2cecc</guid>
-      <pubDate>Fri, 11 Dec 2026 19:49:11 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: grok-voice-tts-1.0</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/openai/openai-python/blob/ecdc740dbc468a3e85192e12d1655c3fa1aa3789/src/openai/types/beta/beta_response.py</link>
-      <guid isPermaLink="false">1797017667553-openai-sdk-models-475ac009</guid>
-      <pubDate>Fri, 11 Dec 2026 19:34:26 GMT</pubDate>
-      <description>OpenAI Python SDK model types: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gpt-6-luna-healthcare, gpt-6.1-terra-healthcare, gpt-6.3-astra, gpt-6.3-astra-healthcare</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1797017626350-artificial-analysis-llm-leaderboard-575b1b50</guid>
-      <pubDate>Fri, 11 Dec 2026 19:33:46 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 142 baris hasil benchmark ditambahkan, 136 dihapus</description>
-    </item>
-    <item>
-      <title>Bocoran model Codex: gpt-6.3-astra</title>
-      <link>https://github.com/openai/codex/blob/main/codex-rs/models-manager/models.json</link>
-      <guid isPermaLink="false">1797017006745-codex-models-json-c6bf34da</guid>
-      <pubDate>Fri, 11 Dec 2026 19:23:26 GMT</pubDate>
-      <description>Codex models.json: 1 bocoran model baru
-
-Ditambahkan: gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI: 3 new model leaks</title>
-      <link>https://github.com/openai/openai-openapi/commit/5321f1201ce60080ac3fa38edb6600de6de0fbdc</link>
-      <guid isPermaLink="false">1797016951147-openai-openapi-spec-models-69a9e46c</guid>
-      <pubDate>Fri, 11 Dec 2026 19:22:29 GMT</pubDate>
-      <description>OpenAI API spec: 3 new model leaks
-
-Ditambahkan: gpt-6-luna-healthcare, gpt-6.1-terra-healthcare, gpt-6.3-astra, gpt-6.3-astra-healthcare</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI upcoming model: openai/astra</title>
-      <link>https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/</link>
-      <guid isPermaLink="false">1797016921964-openai-astra-official-preview-5dc06a48</guid>
-      <pubDate>Fri, 11 Dec 2026 19:21:58 GMT</pubDate>
-      <description>OpenAI Astra official preview: 1 upcoming model preview
-
-Ditambahkan: openai/astra</description>
-    </item>
-    <item>
-      <title>Bocoran model Codex: gpt-6.3-astra</title>
-      <link>https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/model-provider/src/amazon_bedrock/catalog.rs</link>
-      <guid isPermaLink="false">1797016913712-openai-codex-official-code-models-794c0ad0</guid>
-      <pubDate>Fri, 11 Dec 2026 19:21:52 GMT</pubDate>
-      <description>openai/codex official code model references: 1 bocoran model baru
-
-Ditambahkan: gpt-6.3-astra</description>
     </item>
   </channel>
 </rss>
