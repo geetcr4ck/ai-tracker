@@ -6,6 +6,114 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Model catalog changes: 4 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/7c19fb989181a3f7a75eb3bc9dc24829a3826098/providers/vercel/models/assemblyai/tts-1.1.toml</link>
+      <guid isPermaLink="false">1797123877810-models-dev-file-diffs-ffe8451a</guid>
+      <pubDate>Sun, 13 Dec 2026 01:04:37 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 4 new model leaks
+
+Ditambahkan: assemblyai/tts-1.1, inworld/inworld-stt-1, inworld/inworld-tts-2, inworld/inworld-tts-2-flash</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added nvidia/scenefields</title>
+      <link>https://huggingface.co/nvidia/scenefields</link>
+      <guid isPermaLink="false">1797109440439-official-huggingface-new-models-6543ba46</guid>
+      <pubDate>Sat, 12 Dec 2026 21:04:00 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: nvidia/scenefields</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797096382874-models-dev-commits-d842ac04</guid>
+      <pubDate>Sat, 12 Dec 2026 17:26:22 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: glm-5.1, qwen-audio-3.0-asr, qwen3.7-text-embedding</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: qwen-audio-3.0-asr-flash-filetrans</title>
+      <link>https://github.com/anomalyco/models.dev/blob/46eba360ae0c38911e88ebbe4ea1bbd0616f94b9/providers/alibaba/models/qwen-audio-3.0-asr-flash-filetrans.toml</link>
+      <guid isPermaLink="false">1797096372771-models-dev-file-diffs-861266e1</guid>
+      <pubDate>Sat, 12 Dec 2026 17:26:11 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: qwen-audio-3.0-asr-flash-filetrans</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 4 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/e8d38f817454c809e5db8931ac44a769d16f8ff1/providers/databricks/models/databricks-deepseek-v4-1-flash-1017-fast.toml</link>
+      <guid isPermaLink="false">1797095766378-models-dev-file-diffs-978a3221</guid>
+      <pubDate>Sat, 12 Dec 2026 17:16:05 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 4 new model leaks
+
+Ditambahkan: databricks-deepseek-v4-1-flash-1017-fast, databricks-glm-5-4, databricks-kimi-k3-1-pro-fast, nace-ai/drex-max-v2</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/b6392f6366af2091e114cfd8ba6a73d67ac55066/providers/commandcode/models/tencent/hy4-flash.toml</link>
+      <guid isPermaLink="false">1797095462087-models-dev-file-diffs-42180914</guid>
+      <pubDate>Sat, 12 Dec 2026 17:11:01 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: tencent/hy4, tencent/hy4-flash</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 3 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/8c6497887fd0060f5b1b507e4a9c73091f98529f/providers/amazon-bedrock/models/global.openai.gpt-6.3-astra.toml</link>
+      <guid isPermaLink="false">1797094394260-models-dev-file-diffs-43edb9f6</guid>
+      <pubDate>Sat, 12 Dec 2026 16:53:13 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 3 new model leaks
+
+Ditambahkan: global.openai.gpt-6.3-astra, openai.gpt-6.3-astra, us.openai.gpt-6.3-astra</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797093800292-models-dev-commits-23f35ca8</guid>
+      <pubDate>Sat, 12 Dec 2026 16:43:19 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: deepseek-v4.1-flash-1017, qwen3.8-flash, qwen3.8-max, qwen4-max</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 8 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/1c6d5749a4d07e67d0b3677bf0c7e5c92b9aa536/providers/aixy/models/alibaba/qwen3.8-flash.toml</link>
+      <guid isPermaLink="false">1797093790297-models-dev-file-diffs-5441dd10</guid>
+      <pubDate>Sat, 12 Dec 2026 16:43:09 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 8 new model leaks
+
+Ditambahkan: alibaba/qwen3.8-flash, alibaba/qwen3.8-max, alibaba/qwen4-35b-a3b, alibaba/qwen4-max, deepseek/deepseek-flash, deepseek/deepseek-v4-pro, gpt-image-2.5-flare, oathbreaker-qwen4-35b-a3b</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/b75ddae8fdd0feb5350e678192b9bd9363e4453a/providers/digitalocean/models/openai-gpt-6.3-astra.toml</link>
+      <guid isPermaLink="false">1797087730387-models-dev-file-diffs-b0442c53</guid>
+      <pubDate>Sat, 12 Dec 2026 15:02:09 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: gpt-6-3-astra, openai-gpt-6.3-astra</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797085318451-models-dev-commits-cf7e2b88</guid>
+      <pubDate>Sat, 12 Dec 2026 14:21:58 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gpt-6-luna, gpt-6.1-terra</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 3 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/db2eb3e9e128b8be513d3e8b9e5187ef10d369c6/providers/openai/models/gpt-6-luna-healthcare.toml</link>
+      <guid isPermaLink="false">1797085308347-models-dev-file-diffs-43ed1ddf</guid>
+      <pubDate>Sat, 12 Dec 2026 14:21:47 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 3 new model leaks
+
+Ditambahkan: gpt-6-luna-healthcare, gpt-6.1-terra-healthcare, gpt-6.3-astra-healthcare</description>
+    </item>
+    <item>
       <title>Hasil benchmark Artificial Analysis berubah</title>
       <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
       <guid isPermaLink="false">1797070126603-artificial-analysis-api-free-e80469ee</guid>
@@ -326,106 +434,6 @@ Ditambahkan: openai/astra</description>
       <description>openai/codex official code model references: 1 bocoran model baru
 
 Ditambahkan: gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: gpt-6.3-astra</title>
-      <link>https://github.com/anomalyco/models.dev/blob/0ace32995e9ef016522bb02f5d7dd1b4b3b6232f/providers/openai/models/gpt-6.3-astra.toml</link>
-      <guid isPermaLink="false">1797016791020-models-dev-file-diffs-a7663233</guid>
-      <pubDate>Fri, 11 Dec 2026 19:19:50 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menghapus openai/astra</title>
-      <link>https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/</link>
-      <guid isPermaLink="false">1797016323668-openai-astra-official-preview-c098203a</guid>
-      <pubDate>Fri, 11 Dec 2026 19:11:48 GMT</pubDate>
-      <description>OpenAI Astra official preview: 1 removed model entry</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan gpt-6.3-astra</title>
-      <link>https://x.com/i/web/status/2131466959531442389</link>
-      <guid isPermaLink="false">1797016305887-official-x-model-posts-79f1c57e</guid>
-      <pubDate>Fri, 11 Dec 2026 19:11:45 GMT</pubDate>
-      <description>Official AI lab posts on X: 1 entri model baru
-
-Ditambahkan: gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan openai/gpt-6.3-astra</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797016250957-openrouter-models-7a187705</guid>
-      <pubDate>Fri, 11 Dec 2026 19:10:46 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: openai/gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menghapus gpt-6.2</title>
-      <link>https://chatgpt.com/pricing</link>
-      <guid isPermaLink="false">1797015933315-chatgpt-pricing-9764c5aa-confirmed-removal</guid>
-      <pubDate>Fri, 11 Dec 2026 19:05:32 GMT</pubDate>
-      <description>ChatGPT pricing: 1 removed model entry</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menghapus gpt-6.2-astra</title>
-      <link>https://developers.openai.com/api/docs/models/all</link>
-      <guid isPermaLink="false">1797015930114-openai-developer-all-models-9f1518e3-confirmed-removal</guid>
-      <pubDate>Fri, 11 Dec 2026 19:05:29 GMT</pubDate>
-      <description>OpenAI developer all models: 1 removed model entry</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menghapus gpt-6.2-astra</title>
-      <link>https://platform.openai.com/docs/models</link>
-      <guid isPermaLink="false">1797015929523-openai-models-docs-737858fe-confirmed-removal</guid>
-      <pubDate>Fri, 11 Dec 2026 19:05:29 GMT</pubDate>
-      <description>OpenAI model docs: 1 removed model entry</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan gpt-6.3-astra</title>
-      <link>https://developers.openai.com/api/docs/changelog</link>
-      <guid isPermaLink="false">1797015625739-openai-api-changelog-86a602bc</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:24 GMT</pubDate>
-      <description>OpenAI API changelog: 1 entri model baru
-
-Ditambahkan: gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan 2 models</title>
-      <link>https://developers.openai.com/api/docs/models/all</link>
-      <guid isPermaLink="false">1797015624521-openai-developer-all-models-9f1518e3</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:23 GMT</pubDate>
-      <description>OpenAI developer all models: 2 entri model baru
-
-Ditambahkan: gpt-6.2, gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan 4 models</title>
-      <link>https://chatgpt.com/pricing</link>
-      <guid isPermaLink="false">1797015549151-chatgpt-pricing-9764c5aa</guid>
-      <pubDate>Fri, 11 Dec 2026 18:59:08 GMT</pubDate>
-      <description>ChatGPT pricing: 4 entri model baru
-
-Ditambahkan: gpt-6.1-terra, gpt-6.2-astra, gpt-6.3, gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan gpt-6.3-astra</title>
-      <link>https://api.openai.com/v1/models</link>
-      <guid isPermaLink="false">1797015239574-openai-api-models-6630f07c</guid>
-      <pubDate>Fri, 11 Dec 2026 18:53:58 GMT</pubDate>
-      <description>OpenAI API models: 1 entri model baru
-
-Ditambahkan: gpt-6.3-astra</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): black-forest-labs/flux-1.1-pro</title>
-      <link>https://github.com/cloudflare/cloudflare-docs/blob/c72b05c7bdf9aebc42fd050094273cdecfc0fcfd/src/content/catalog-models/black-forest-labs-flux-1.1-pro.json</link>
-      <guid isPermaLink="false">1797014618474-cloudflare-gateway-catalog-4a8de6d5</guid>
-      <pubDate>Fri, 11 Dec 2026 18:43:36 GMT</pubDate>
-      <description>Cloudflare public model catalog: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: black-forest-labs/flux-1.1-pro</description>
     </item>
   </channel>
 </rss>
