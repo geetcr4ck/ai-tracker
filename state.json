@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793630136179-official-x-model-posts-3-1110ba4c",
-    "1793632438598-microsoft-command-line-sitemap-9d982915-model-page",
-    "1793639351901-gemini-models-docs-cc502e12",
-    "1793639352037-gemini-api-model-reference-cc502e12",
-    "1793644522948-gemini-models-docs-b56b9c33",
     "1793648874513-xai-news-sitemap-27ef22d2-new-page",
     "1793654366838-openai-models-docs-48d61299",
     "1793658771741-arena-live-model-roster-bf21b73d",
@@ -499,6 +494,11 @@
     "1797021073101-github-copilot-native-models-9df8f7f2",
     "1797021336355-openai-sdk-package-models-cf262b2b",
     "1797021575391-artificial-analysis-llm-leaderboard-59159c23",
-    "1797021594070-official-huggingface-new-models-7da540c5"
+    "1797021594070-official-huggingface-new-models-7da540c5",
+    "1797109440439-official-huggingface-new-models-6543ba46",
+    "1797123877810-models-dev-file-diffs-ffe8451a",
+    "1797142163185-artificial-analysis-api-free-19e50493",
+    "1797152254847-google-antigravity-changelog-models-37695522",
+    "1797159394144-models-dev-file-diffs-f8b8a045"
   ]
 }
