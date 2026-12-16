@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793737027105-openrouter-models-2b9fcf35",
-    "1793737160055-openrouter-models-64460ef5",
-    "1793738227569-openrouter-models-20a2e943",
-    "1793738916555-artificial-analysis-api-free-54c02381",
-    "1793739933485-artificial-analysis-api-free-1fcc128e",
     "1793740220963-artificial-analysis-api-free-86e430ea",
     "1793743925683-gemini-cli-github-model-configs-d1d7a3d4",
     "1793748910202-google-antigravity-desktop-models-6b53daa3",
@@ -499,6 +494,11 @@
     "1797354444383-artificial-analysis-model-discovery-279a1a18",
     "1797354649758-artificial-analysis-llm-leaderboard-814fb984",
     "1797354963414-anthropic-news-bb0cfafb-new-page",
-    "1797355146790-models-dev-file-diffs-85f6eab2"
+    "1797355146790-models-dev-file-diffs-85f6eab2",
+    "1797370653542-anthropic-news-a3986526-new-page",
+    "1797371368252-openrouter-models-60f3a32f",
+    "1797371495232-openrouter-models-40b69d9f",
+    "1797371721741-blog-deepmind-222c49fa-new-page",
+    "1797373092950-official-x-model-posts-60cce8bb"
   ]
 }
