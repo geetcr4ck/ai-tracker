@@ -6,6 +6,60 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Katalog model berubah (referensi kode): claude-haiku-5.5</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797516914617-models-dev-commits-f3451d01</guid>
+      <pubDate>Thu, 17 Dec 2026 14:15:14 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: claude-haiku-5.5</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: in.anthropic.claude-haiku-5-5</title>
+      <link>https://github.com/anomalyco/models.dev/blob/e19c08f02351c13a169c5757687d042b19d62462/providers/amazon-bedrock/models/in.anthropic.claude-haiku-5-5.toml</link>
+      <guid isPermaLink="false">1797516901581-models-dev-file-diffs-3fe0f150</guid>
+      <pubDate>Thu, 17 Dec 2026 14:15:00 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: in.anthropic.claude-haiku-5-5</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: perplexity/hydra-1-flash</title>
+      <link>https://github.com/anomalyco/models.dev/blob/9ee369fdc521b41797bd6b5a470008cdbe38931a/providers/nano-gpt/models/perplexity/hydra-1-flash.toml</link>
+      <guid isPermaLink="false">1797510831666-models-dev-file-diffs-b1c96268</guid>
+      <pubDate>Thu, 17 Dec 2026 12:33:50 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: perplexity/hydra-1-flash</description>
+    </item>
+    <item>
+      <title>Image, video &amp; audio labs menambahkan pixverse-7</title>
+      <link>https://x.com/i/web/status/2133480946028699989</link>
+      <guid isPermaLink="false">1797496483081-official-x-model-posts-4-ab29f0fb</guid>
+      <pubDate>Thu, 17 Dec 2026 08:34:42 GMT</pubDate>
+      <description>Official AI lab posts on X (group 4): 1 entri model baru
+
+Ditambahkan: pixverse-7</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/openclaw/openclaw/releases</link>
+      <guid isPermaLink="false">1797493615172-openclaw-github-releases-32908f06</guid>
+      <pubDate>Thu, 17 Dec 2026 07:46:54 GMT</pubDate>
+      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: deepseek-v4-flash, minimax-m2.7</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added baai/tac-vla</title>
+      <link>https://huggingface.co/baai/tac-vla</link>
+      <guid isPermaLink="false">1797493603245-official-huggingface-new-models-f260fbd1</guid>
+      <pubDate>Thu, 17 Dec 2026 07:46:41 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: baai/tac-vla</description>
+    </item>
+    <item>
       <title>Model catalog changes: 3 new model leaks</title>
       <link>https://github.com/anomalyco/models.dev/blob/31ae65c3032e54d9378ddd7dcaa13c6a62bed1de/providers/vercel/models/google/gemini-live-1.toml</link>
       <guid isPermaLink="false">1797489455638-models-dev-file-diffs-41c9eade</guid>
@@ -392,58 +446,6 @@ Ditambahkan: glm-4.7</description>
       <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
 
 Ditambahkan: juice/juice-1</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: nvidia/nvidia-nemotron-3.5-decision-8b-nvfp4</title>
-      <link>https://github.com/anomalyco/models.dev/blob/9d960ed63670e3e3121cf8da333290318e1840f3/providers/deepinfra/models/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4.toml</link>
-      <guid isPermaLink="false">1797442197559-models-dev-file-diffs-8de7d42d</guid>
-      <pubDate>Wed, 16 Dec 2026 17:29:57 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: nvidia/nvidia-nemotron-3.5-decision-8b-nvfp4</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 3 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/6a521a4d366444d31525d737cd7b98bdafa25221/providers/alibaba-cn/models/vanchin/deepseek-v4.1-flash-1214.toml</link>
-      <guid isPermaLink="false">1797441587797-models-dev-file-diffs-8dfaaae0</guid>
-      <pubDate>Wed, 16 Dec 2026 17:19:47 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 3 new model leaks
-
-Ditambahkan: databricks-qwen3-next-80b-a3b-instruct, databricks-qwen35-122b-a10b, vanchin/deepseek-v4.1-flash-1214</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): qwen3-next</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797441576308-models-dev-commits-ab05ecea</guid>
-      <pubDate>Wed, 16 Dec 2026 17:19:35 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: qwen3-next</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan langchain/raven-1</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797441298552-openrouter-models-ac82955f</guid>
-      <pubDate>Wed, 16 Dec 2026 17:14:56 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: langchain/raven-1</description>
-    </item>
-    <item>
-      <title>Gemini: 2 new model leaks</title>
-      <link>https://console.cloud.google.com/iam-admin/quotas</link>
-      <guid isPermaLink="false">1797437505000-google-cloud-gemini-api-quotas-24c6f77b</guid>
-      <pubDate>Wed, 16 Dec 2026 16:11:44 GMT</pubDate>
-      <description>Google Cloud Gemini API quotas: 2 new model leaks
-
-Ditambahkan: gemini-live-1, gemini-live-duplex-1</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</link>
-      <guid isPermaLink="false">1797437378624-blog-google-ai-7fe1f7de-new-page</guid>
-      <pubDate>Wed, 16 Dec 2026 16:09:38 GMT</pubDate>
-      <description>Google AI Blog: halaman web baru</description>
     </item>
   </channel>
 </rss>

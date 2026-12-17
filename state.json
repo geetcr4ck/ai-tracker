@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793775335621-artificial-analysis-api-free-85b79983",
-    "1793777191530-xai-release-notes-6c25f032",
-    "1793782614443-kimi-platform-models-en-3095a719",
-    "1793787873894-official-x-model-posts-057c12ca",
-    "1793794815032-cohere-release-notes-fdc816ae",
     "1793794816613-cohere-models-docs-272fd77c",
     "1793806207232-kimi-huggingface-models-6d1d8568",
     "1793806774067-artificial-analysis-api-free-16108e3e",
@@ -499,6 +494,11 @@
     "1797433508893-models-dev-file-diffs-521bd190",
     "1797434725698-models-dev-file-diffs-af3bc476",
     "1797435643865-models-dev-file-diffs-efea64b2",
-    "1797436277098-anthropic-news-365b6544-new-page"
+    "1797436277098-anthropic-news-365b6544-new-page",
+    "1797441298552-openrouter-models-ac82955f",
+    "1797441576308-models-dev-commits-ab05ecea",
+    "1797441587797-models-dev-file-diffs-8dfaaae0",
+    "1797442197559-models-dev-file-diffs-8de7d42d",
+    "1797443109058-models-dev-file-diffs-8493be65"
   ]
 }
