@@ -7,6 +7,81 @@
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1797545598087-artificial-analysis-api-free-f55fc619</guid>
+      <pubDate>Thu, 17 Dec 2026 22:13:16 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 2 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: deepseek-4-1-flash-1214</title>
+      <link>https://github.com/anomalyco/models.dev/blob/c9aec3bafd71d187419845a4ec6f096d12c637aa/providers/verda/models/deepseek-4-1-flash-1214.toml</link>
+      <guid isPermaLink="false">1797543125366-models-dev-file-diffs-7d73e78f</guid>
+      <pubDate>Thu, 17 Dec 2026 21:32:04 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: deepseek-4-1-flash-1214</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797543110135-models-dev-commits-016c2ecf</guid>
+      <pubDate>Thu, 17 Dec 2026 21:31:49 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: deepseek-4-1-flash-1017, deepseek-4-1-flash-1214, kimi-k3-1</description>
+    </item>
+    <item>
+      <title>Halaman web baru ChatGPT/OpenAI</title>
+      <link>https://openai.com/index/pbc-impact-report-2026</link>
+      <guid isPermaLink="false">1797541432757-blog-openai-sitemap-company-8ecab7ae-new-page</guid>
+      <pubDate>Thu, 17 Dec 2026 21:03:50 GMT</pubDate>
+      <description>OpenAI News (company): halaman web baru</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://downloads.factory.ai/factory-cli/releases/1.36.1/linux/x64/droid</link>
+      <guid isPermaLink="false">1797541285174-factory-droid-registry-8f8e90a6</guid>
+      <pubDate>Thu, 17 Dec 2026 21:01:18 GMT</pubDate>
+      <description>Factory Droid packaged model registry: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: mistral-5-0-flash, mistral-5-0-nano, mistral-5-flash, mistral-5-nano</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797536397659-models-dev-commits-7c9a695c</guid>
+      <pubDate>Thu, 17 Dec 2026 19:39:57 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: deepseek-v4-flash-free, deepseek-v4.1-flash-1214-free, glm-5.3-flash-free, glm5.2, glm5.3</description>
+    </item>
+    <item>
+      <title>Halaman web baru Thinking Machines</title>
+      <link>https://thinkingmachines.ai/news/inkling-interaction</link>
+      <guid isPermaLink="false">1797536210709-blog-thinking-machines-news-919ff2f7-new-page</guid>
+      <pubDate>Thu, 17 Dec 2026 19:36:50 GMT</pubDate>
+      <description>Thinking Machines News: halaman web baru</description>
+    </item>
+    <item>
+      <title>Thinking Machines menambahkan inkling</title>
+      <link>https://thinkingmachines.ai/news/inkling-interaction</link>
+      <guid isPermaLink="false">1797535708487-thinking-machines-model-announcements-b3e53e27-model-page-release</guid>
+      <pubDate>Thu, 17 Dec 2026 19:28:28 GMT</pubDate>
+      <description>Thinking Machines official model announcements: 1 entri model baru
+
+Ditambahkan: inkling</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797535492533-models-dev-commits-b6c5055b</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:52 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: deepseek-v4-pro-0813, qwen3-2507, qwen3-coder, qwen3.5-27b, qwen3.8-flash-next</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
       <link>https://artificialanalysis.ai/leaderboards/models</link>
       <guid isPermaLink="false">1797534727043-artificial-analysis-llm-leaderboard-d0e2ed81</guid>
       <pubDate>Thu, 17 Dec 2026 19:12:06 GMT</pubDate>
@@ -361,85 +436,6 @@ Ditambahkan: levanto/sage2</description>
       <guid isPermaLink="false">1797466364553-artificial-analysis-api-free-68676404</guid>
       <pubDate>Thu, 17 Dec 2026 00:12:42 GMT</pubDate>
       <description>Artificial Analysis API free LLM data: 26 baris hasil benchmark ditambahkan, 26 dihapus</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): haiku5</title>
-      <link>https://registry.npmjs.org/@github/copilot-linux-x64/-/copilot-linux-x64-1.0.129-1.tgz</link>
-      <guid isPermaLink="false">1797465696947-github-copilot-native-models-d63e242c</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:42 GMT</pubDate>
-      <description>GitHub Copilot CLI build diffs: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: haiku5</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan meta/muse-video-2</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797460620247-openrouter-models-27244698</guid>
-      <pubDate>Wed, 16 Dec 2026 22:36:57 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: meta/muse-video-2</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan meta/muse-image-2</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797460094577-openrouter-models-10f0fefb</guid>
-      <pubDate>Wed, 16 Dec 2026 22:28:12 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: meta/muse-image-2</description>
-    </item>
-    <item>
-      <title>Meta menambahkan 2 models</title>
-      <link>https://x.com/i/web/status/2133323393197887676</link>
-      <guid isPermaLink="false">1797458911565-official-x-model-posts-2-fefef70d</guid>
-      <pubDate>Wed, 16 Dec 2026 22:08:31 GMT</pubDate>
-      <description>Official AI lab posts on X (group 2): 2 entri model baru
-
-Ditambahkan: muse-image-2, muse-video-2</description>
-    </item>
-    <item>
-      <title>Halaman web baru Microsoft</title>
-      <link>https://commandline.microsoft.com/</link>
-      <guid isPermaLink="false">1797458671588-microsoft-command-line-sitemap-de572c5f-new-page</guid>
-      <pubDate>Wed, 16 Dec 2026 22:04:30 GMT</pubDate>
-      <description>Microsoft Command Line blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Meta: 5 new model leaks</title>
-      <link>https://dev.meta.ai/docs/models/</link>
-      <guid isPermaLink="false">1797458182447-meta-model-api-docs-ssr-c1efe171</guid>
-      <pubDate>Wed, 16 Dec 2026 21:56:21 GMT</pubDate>
-      <description>Meta Model API SSR catalog: 5 new model leaks
-
-Ditambahkan: muse-image-1, muse-image-2, muse-image-2.0, muse-video-2, muse-video-2.0</description>
-    </item>
-    <item>
-      <title>Meta menambahkan muse-image-1</title>
-      <link>https://dev.meta.ai/docs/models/</link>
-      <guid isPermaLink="false">1797458175359-meta-model-api-docs-e2f6f815</guid>
-      <pubDate>Wed, 16 Dec 2026 21:56:14 GMT</pubDate>
-      <description>Meta Model API models: 1 entri model baru
-
-Ditambahkan: muse-image-1, muse-image-2, muse-image-2.0, muse-video-2, muse-video-2.0</description>
-    </item>
-    <item>
-      <title>Meta menambahkan 2 models</title>
-      <link>https://api.meta.ai/v1/models</link>
-      <guid isPermaLink="false">1797457756285-meta-model-api-live-models-32a64e21</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:15 GMT</pubDate>
-      <description>Meta Model API live models: 2 entri model baru
-
-Ditambahkan: muse-image-2.0, muse-video-2.0</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan typesafe/jev-1.16</title>
-      <link>https://openrouter.ai/api/v1/models</link>
-      <guid isPermaLink="false">1797456722069-openrouter-decision-models-ac75b481</guid>
-      <pubDate>Wed, 16 Dec 2026 21:32:01 GMT</pubDate>
-      <description>OpenRouter decision models: 1 entri model baru
-
-Ditambahkan: typesafe/jev-1.16</description>
     </item>
   </channel>
 </rss>

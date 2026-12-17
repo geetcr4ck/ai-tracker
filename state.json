@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793813479201-artificial-analysis-api-free-f2442701",
-    "1793818193574-openrouter-models-9b90f8a3",
-    "1793819361702-openrouter-models-9f12c030",
-    "1793819985699-openrouter-models-5f27b3bc-confirmed-removal",
-    "1793820370131-artificial-analysis-api-free-380535c9",
     "1793822084037-cognition-swe-announcements-6728478d-model-page",
     "1793822136402-official-x-model-posts-b798d6f9",
     "1793834565457-openai-developer-all-models-eba6f2bd",
@@ -499,6 +494,11 @@
     "1797451490898-models-dev-commits-eaf22f24",
     "1797451610140-elevenlabs-models-docs-b25c84ac",
     "1797452021128-blog-deepmind-dd553215-new-page",
-    "1797453821098-reflection-models-docs-d785eefe"
+    "1797453821098-reflection-models-docs-d785eefe",
+    "1797456722069-openrouter-decision-models-ac75b481",
+    "1797457756285-meta-model-api-live-models-32a64e21",
+    "1797458175359-meta-model-api-docs-e2f6f815",
+    "1797458182447-meta-model-api-docs-ssr-c1efe171",
+    "1797458671588-microsoft-command-line-sitemap-de572c5f-new-page"
   ]
 }
