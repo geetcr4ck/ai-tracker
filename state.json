@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793740220963-artificial-analysis-api-free-86e430ea",
-    "1793743925683-gemini-cli-github-model-configs-d1d7a3d4",
-    "1793748910202-google-antigravity-desktop-models-6b53daa3",
-    "1793749409884-openrouter-models-c80a3b62",
-    "1793755882891-artificial-analysis-api-free-1558bf55",
     "1793758919790-artificial-analysis-api-free-3f7925cd",
     "1793763588002-openai-sdk-models-6b1d3ddc",
     "1793765494280-tencent-hy-models-docs-87f31f25",
@@ -499,6 +494,11 @@
     "1797371368252-openrouter-models-60f3a32f",
     "1797371495232-openrouter-models-40b69d9f",
     "1797371721741-blog-deepmind-222c49fa-new-page",
-    "1797373092950-official-x-model-posts-60cce8bb"
+    "1797373092950-official-x-model-posts-60cce8bb",
+    "1797403217414-models-dev-file-diffs-ba4ad919",
+    "1797409199634-openrouter-models-d4ad333d",
+    "1797411985071-deepswe-benchlm-mirror-92d3ff69",
+    "1797419246106-models-dev-file-diffs-1ad3de20",
+    "1797424701036-models-dev-file-diffs-55032be2"
   ]
 }
