@@ -6,6 +6,49 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Model catalog changes: 7 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/edenai/models/mistral-5-flash.toml</link>
+      <guid isPermaLink="false">1797575645119-models-dev-file-diffs-eccfdc05</guid>
+      <pubDate>Fri, 18 Dec 2026 06:34:04 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 7 new model leaks
+
+Ditambahkan: deepinfra/mistral-nemo, deepseek/deepseek-v4.1-flash-1214-fast, deepseek/deepseek-v4.1-flash-1214:tee, meta/muse-realtime-voice-1.0, mistral-nemo, reka-ai/deepseek-v4.1-flash-1214, reka-ai/deepseek-v4.1-flash-latest</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1797567215308-artificial-analysis-api-free-5fb251a5</guid>
+      <pubDate>Fri, 18 Dec 2026 04:13:32 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>NVIDIA menambahkan 2 models</title>
+      <link>https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/release-notes.html</link>
+      <guid isPermaLink="false">1797563736748-nvidia-nim-models-docs-f7b6b92a</guid>
+      <pubDate>Fri, 18 Dec 2026 03:15:35 GMT</pubDate>
+      <description>NVIDIA NIM model release notes: 2 entri model baru
+
+Ditambahkan: nemotron-3-ultra-550b, nemotron-3-ultra-550b-a</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: gemini-live-duplex-1</title>
+      <link>https://github.com/anomalyco/models.dev/blob/c498b3abff39714ced729a8ffc5592586144ad28/providers/google/models/gemini-live-duplex-1.toml</link>
+      <guid isPermaLink="false">1797563200990-models-dev-file-diffs-7163821f</guid>
+      <pubDate>Fri, 18 Dec 2026 03:06:40 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: gemini-live-duplex-1</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797563184695-models-dev-commits-e800cc82</guid>
+      <pubDate>Fri, 18 Dec 2026 03:06:24 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-live-duplex-1, gpt-5.6-luna, gpt-6, qwen3.5-397b-a17b</description>
+    </item>
+    <item>
       <title>Bocoran model dari katalog: inkling-interaction</title>
       <link>https://artificialanalysis.ai/models/inkling-interaction</link>
       <guid isPermaLink="false">1797557263648-artificial-analysis-model-discovery-a1f51fd9</guid>
@@ -389,51 +432,6 @@ Ditambahkan: google/gemini-live-1, google/gemini-live-duplex-1, meta/muse-video-
       <description>Factory Droid packaged model registry: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
 
 Ditambahkan: glm-5.4</description>
-    </item>
-    <item>
-      <title>Bocoran model LM Arena: mai-code-2.1</title>
-      <link>https://arena.ai/</link>
-      <guid isPermaLink="false">1797485057408-arena-live-model-roster-65063504</guid>
-      <pubDate>Thu, 17 Dec 2026 05:24:17 GMT</pubDate>
-      <description>Arena live selectable-model roster: 1 bocoran model baru
-
-Ditambahkan: mai-code-2.1</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): glm-4-32b-0414</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797483238963-models-dev-commits-816693b2</guid>
-      <pubDate>Thu, 17 Dec 2026 04:53:58 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: glm-4-32b-0414</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): glm-5</title>
-      <link>https://github.com/openclaw/openclaw/releases</link>
-      <guid isPermaLink="false">1797482331385-openclaw-github-releases-b3a1ffe2</guid>
-      <pubDate>Thu, 17 Dec 2026 04:38:50 GMT</pubDate>
-      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: glm-5</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 4 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/5d14c17fd7e4e06d94c95ad3d2cfb697e86f1a69/providers/kenari/models/kimi-k3-1-pro-abliterated.toml</link>
-      <guid isPermaLink="false">1797482317377-models-dev-file-diffs-1b41649f</guid>
-      <pubDate>Thu, 17 Dec 2026 04:38:36 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 4 new model leaks
-
-Ditambahkan: deepseek-ai/deepseek-v4.1-flash-1214-abliterated, kimi-k3-1-pro-abliterated, meta/muse-image-2, meta/muse-video-2</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 2 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/c1bde6f0ee2800f166e10caafea89ddc2ecba5f7/providers/cloudflare-ai-gateway/models/z-ai/glm-5.3-flash.toml</link>
-      <guid isPermaLink="false">1797481107241-models-dev-file-diffs-5e307c19</guid>
-      <pubDate>Thu, 17 Dec 2026 04:18:26 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 2 new model leaks
-
-Ditambahkan: accounts/fireworks/models/minimax-m4, z-ai/glm-5.3-flash</description>
     </item>
   </channel>
 </rss>
