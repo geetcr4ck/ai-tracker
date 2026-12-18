@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793859698371-huggingface-observed-publish-09a8f421",
-    "1793861943437-official-huggingface-new-models-2d72fd04",
-    "1793862602014-openai-codex-official-code-models-c3390eeb",
-    "1793863797438-official-huggingface-new-models-46cb146f",
-    "1793870191926-factory-droid-registry-7a87bd34",
     "1793884894463-openrouter-models-33fdae3d",
     "1793885944150-official-huggingface-new-models-3f07a724",
     "1793887757459-cerebras-api-models-17555861",
@@ -499,6 +494,11 @@
     "1797489455638-models-dev-file-diffs-41c9eade",
     "1797493603245-official-huggingface-new-models-f260fbd1",
     "1797493615172-openclaw-github-releases-32908f06",
-    "1797496483081-official-x-model-posts-4-ab29f0fb"
+    "1797496483081-official-x-model-posts-4-ab29f0fb",
+    "1797536397659-models-dev-commits-7c9a695c",
+    "1797541285174-factory-droid-registry-8f8e90a6",
+    "1797541432757-blog-openai-sitemap-company-8ecab7ae-new-page",
+    "1797543110135-models-dev-commits-016c2ecf",
+    "1797543125366-models-dev-file-diffs-7d73e78f"
   ]
 }

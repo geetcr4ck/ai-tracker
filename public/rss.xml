@@ -6,6 +6,393 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Gemini announced gemini-titanium</title>
+      <link>https://x.com/i/web/status/2134004771342168358</link>
+      <guid isPermaLink="false">1797621365507-official-x-model-posts-414f458d</guid>
+      <pubDate>Fri, 18 Dec 2026 19:16:05 GMT</pubDate>
+      <description>Official AI lab posts on X: 1 model announced
+
+Ditambahkan: gemini-titanium</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: glm-5.4</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock</link>
+      <guid isPermaLink="false">1797621102455-aws-ml-model-launches-89286c08-model-page</guid>
+      <pubDate>Fri, 18 Dec 2026 19:11:42 GMT</pubDate>
+      <description>AWS Machine Learning Blog model launches: 1 bocoran model baru
+
+Ditambahkan: glm-5.4</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: deepseek-v4.1-flash-1214-fast</title>
+      <link>https://github.com/anomalyco/models.dev/blob/207c1c16c2e277c50d65badf5e27815a9a6db90e/providers/tokenharbor/models/deepseek-v4.1-flash-1214-fast.toml</link>
+      <guid isPermaLink="false">1797620986610-models-dev-file-diffs-b9c61bb0</guid>
+      <pubDate>Fri, 18 Dec 2026 19:09:45 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: deepseek-v4.1-flash-1214-fast</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797620774350-models-dev-commits-c1aed770</guid>
+      <pubDate>Fri, 18 Dec 2026 19:06:14 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: kimi-k3.1-pro, qwen4, qwen4-35b-a3b</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/f9329878e7a9e74f5a63f4cdf3e4b44d6f0aca73/providers/cheapllm/models/deepseek-v4.1-flash-1214.toml</link>
+      <guid isPermaLink="false">1797620760575-models-dev-file-diffs-87df642d</guid>
+      <pubDate>Fri, 18 Dec 2026 19:05:59 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: greenpt/kimi-k3.1-pro, tinfoil/inkling-2-small</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 7 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/07122e803db64232ec677bddf7824d45dbe30f7e/providers/edenai/models/gemini-helium.toml</link>
+      <guid isPermaLink="false">1797618803931-models-dev-file-diffs-48ed62c7</guid>
+      <pubDate>Fri, 18 Dec 2026 18:33:22 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 7 new model leaks
+
+Ditambahkan: ~google/gemini-helium-latest, bytedance/seedance-2.6, consensusprotocol/glm-5.3-flash-cybersecurity, glm-5.3-flash-cybersecurity, google/gemini-4-helium, google/gemini-helium, nex-agi/nex-ic</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: longcat-2.6-flash-preview</title>
+      <link>https://github.com/anomalyco/models.dev/blob/ffb2d2c69188e650f3e3e7590386775f374486f6/providers/longcat/models/LongCat-2.6-Flash-Preview.toml</link>
+      <guid isPermaLink="false">1797615981101-models-dev-file-diffs-93407aa4</guid>
+      <pubDate>Fri, 18 Dec 2026 17:46:20 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: longcat-2.6-flash-preview</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 3 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/bf535c3459d9367f500e63db109fc2104a363f23/providers/fireworks-ai/models/accounts/fireworks/models/ultramarine-1-flash.toml</link>
+      <guid isPermaLink="false">1797614935111-models-dev-file-diffs-b9e9df75</guid>
+      <pubDate>Fri, 18 Dec 2026 17:28:54 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 3 new model leaks
+
+Ditambahkan: accounts/fireworks/models/ultramarine-1-flash, accounts/fireworks/routers/minimax-m3p1-flash-spot, gemini-helium</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI new webpages</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="false">1797614833215-blog-openai-daf0c494-new-page</guid>
+      <pubDate>Fri, 18 Dec 2026 17:27:12 GMT</pubDate>
+      <description>OpenAI News: 2 new webpages</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan nex-agi/nex-ic</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797614745033-openrouter-models-3f0862e3</guid>
+      <pubDate>Fri, 18 Dec 2026 17:25:33 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: nex-agi/nex-ic</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797614731492-models-dev-commits-261b5930</guid>
+      <pubDate>Fri, 18 Dec 2026 17:25:30 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-3.1-pro, gemini-3.6-flash</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797614511494-models-dev-commits-f9ca3863</guid>
+      <pubDate>Fri, 18 Dec 2026 17:21:51 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: kimi-k3, qwen3.5, qwen3.8</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 3 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/0ee312cc051f8a8451adf802f9c95905a7f6370f/providers/huggingface/models/mistralai/NemoChonk-Flash-422B-A24B-Preview.toml</link>
+      <guid isPermaLink="false">1797614499888-models-dev-file-diffs-b428ec59</guid>
+      <pubDate>Fri, 18 Dec 2026 17:21:39 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 3 new model leaks
+
+Ditambahkan: doubao-seedance-2-6-261215, mistralai/nemochonk-flash-422b-a24b-preview, mistralai/nemochonk-nano-95b-a7b-preview</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797614202189-models-dev-commits-28ebaa6e</guid>
+      <pubDate>Fri, 18 Dec 2026 17:16:41 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: claude-mythos-5.2, mimo-v2.6-pro</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/76a72421575b986d4771e2aec7a8a2e3280bb01f/providers/openai/models/gpt-live-1.2.toml</link>
+      <guid isPermaLink="false">1797614191703-models-dev-file-diffs-1f2739e6</guid>
+      <pubDate>Fri, 18 Dec 2026 17:16:30 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: gpt-live-1.2, stepaudio-3-chat</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: gemini-helium</title>
+      <link>https://artificialanalysis.ai/models/gemini-helium</link>
+      <guid isPermaLink="false">1797613569890-artificial-analysis-model-discovery-0c00a4b2</guid>
+      <pubDate>Fri, 18 Dec 2026 17:06:09 GMT</pubDate>
+      <description>Artificial Analysis new model listings: 1 bocoran model baru
+
+Ditambahkan: gemini-helium</description>
+    </item>
+    <item>
+      <title>Reflection AI/Beam menambahkan beam-1.0</title>
+      <link>https://x.com/i/web/status/2133971932521652266</link>
+      <guid isPermaLink="false">1797613545589-official-x-model-posts-4-04c57392</guid>
+      <pubDate>Fri, 18 Dec 2026 17:05:45 GMT</pubDate>
+      <description>Official AI lab posts on X (group 4): 1 entri model baru
+
+Ditambahkan: beam-1.0</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: jev-1.16</title>
+      <link>https://github.com/anomalyco/models.dev/blob/167d18ecc4b3620e99e67af93f6010ab572d4cb4/providers/opencode-go/models/jev-1.16.toml</link>
+      <guid isPermaLink="false">1797613519316-models-dev-file-diffs-170e845f</guid>
+      <pubDate>Fri, 18 Dec 2026 17:05:18 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: jev-1.16</description>
+    </item>
+    <item>
+      <title>Gemini code reference: model identifiers</title>
+      <link>https://unpkg.com/@google/genai@3.12.0/dist/web/web.d.ts</link>
+      <guid isPermaLink="false">1797613446641-google-genai-js-models-6029b082</guid>
+      <pubDate>Fri, 18 Dec 2026 17:04:04 GMT</pubDate>
+      <description>Google GenAI JS: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-helium, gemini-transcribe-1</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan ~google/gemini-helium-latest</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797613451278-openrouter-models-48660bb0</guid>
+      <pubDate>Fri, 18 Dec 2026 17:03:58 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: ~google/gemini-helium-latest</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan bytedance/seedance-2.6</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797613302376-openrouter-models-5cabd04f</guid>
+      <pubDate>Fri, 18 Dec 2026 17:01:38 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: bytedance/seedance-2.6</description>
+    </item>
+    <item>
+      <title>Halaman web baru ChatGPT/OpenAI</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <guid isPermaLink="false">1797613276069-blog-openai-sitemap-product-c764b4be-new-page</guid>
+      <pubDate>Fri, 18 Dec 2026 17:01:15 GMT</pubDate>
+      <description>OpenAI News (product): halaman web baru</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): gpt-live-1.2</title>
+      <link>https://github.com/openai/openai-python/blob/e5c61a964e4c0a20a5018d2bbdc1d17c220ed327/src/openai/types/live/media_session_config_param.py</link>
+      <guid isPermaLink="false">1797613200730-openai-sdk-models-d6adf578</guid>
+      <pubDate>Fri, 18 Dec 2026 16:59:59 GMT</pubDate>
+      <description>OpenAI Python SDK model types: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gpt-live-1.2</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan google/gemini-helium</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797612753248-openrouter-models-0c7c271d</guid>
+      <pubDate>Fri, 18 Dec 2026 16:52:25 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: google/gemini-helium</description>
+    </item>
+    <item>
+      <title>Halaman web baru Gemini</title>
+      <link>https://deepmind.google/blog/introducing-gemini-helium</link>
+      <guid isPermaLink="false">1797611933779-blog-deepmind-d065a76c-new-page</guid>
+      <pubDate>Fri, 18 Dec 2026 16:38:52 GMT</pubDate>
+      <description>Google DeepMind Blog: halaman web baru</description>
+    </item>
+    <item>
+      <title>Gemini menambahkan gemini-helium</title>
+      <link>https://x.com/i/web/status/2133964488571547738</link>
+      <guid isPermaLink="false">1797611768377-official-x-model-posts-2-4c701b7c</guid>
+      <pubDate>Fri, 18 Dec 2026 16:36:08 GMT</pubDate>
+      <description>Official AI lab posts on X (group 2): 1 entri model baru
+
+Ditambahkan: gemini-helium</description>
+    </item>
+    <item>
+      <title>Gemini menambahkan gemini-helium</title>
+      <link>https://deepmind.google/models/</link>
+      <guid isPermaLink="false">1797611744354-google-deepmind-models-index-3b079370</guid>
+      <pubDate>Fri, 18 Dec 2026 16:35:44 GMT</pubDate>
+      <description>Google DeepMind models index: 1 entri model baru
+
+Ditambahkan: gemini-helium</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI menambahkan gpt-live-1.2</title>
+      <link>https://x.com/i/web/status/2133961310098583746</link>
+      <guid isPermaLink="false">1797611012784-official-x-model-posts-2-9f378544</guid>
+      <pubDate>Fri, 18 Dec 2026 16:23:32 GMT</pubDate>
+      <description>Official AI lab posts on X (group 2): 1 entri model baru
+
+Ditambahkan: gpt-live-1.2</description>
+    </item>
+    <item>
+      <title>Halaman web baru ChatGPT/OpenAI</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">1797610611711-blog-openai-da114cb5-new-page</guid>
+      <pubDate>Fri, 18 Dec 2026 16:16:51 GMT</pubDate>
+      <description>OpenAI News: halaman web baru</description>
+    </item>
+    <item>
+      <title>Halaman web baru Claude</title>
+      <link>https://www.anthropic.com/research/progress-on-flashprove</link>
+      <guid isPermaLink="false">1797610586392-blog-anthropic-research-9470a57c-new-page</guid>
+      <pubDate>Fri, 18 Dec 2026 16:16:25 GMT</pubDate>
+      <description>Anthropic Research: halaman web baru</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1797610443249-artificial-analysis-api-free-6288007d</guid>
+      <pubDate>Fri, 18 Dec 2026 16:14:01 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 188 baris hasil benchmark ditambahkan, 188 dihapus</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI menambahkan 2 models</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">1797610366407-openai-news-rss-ceb644cb-model-page</guid>
+      <pubDate>Fri, 18 Dec 2026 16:12:46 GMT</pubDate>
+      <description>OpenAI News RSS: 2 entri model baru
+
+Ditambahkan: gpt-live-1, gpt-live-1.2</description>
+    </item>
+    <item>
+      <title>Bocoran model ChatGPT/OpenAI: gpt-live-1.2</title>
+      <link>https://github.com/openai/openai-openapi/commit/856f7eb2312c79069f5bdbffeb124fac15c3dc9a</link>
+      <guid isPermaLink="false">1797610315865-openai-openapi-spec-models-d84941fe</guid>
+      <pubDate>Fri, 18 Dec 2026 16:11:53 GMT</pubDate>
+      <description>OpenAI API spec: 1 bocoran model baru
+
+Ditambahkan: gpt-live-1.2</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI menghapus gpt-live-1.1</title>
+      <link>https://platform.openai.com/docs/models</link>
+      <guid isPermaLink="false">1797609919520-openai-models-docs-842288eb-confirmed-removal</guid>
+      <pubDate>Fri, 18 Dec 2026 16:05:18 GMT</pubDate>
+      <description>OpenAI model docs: 1 removed model entry</description>
+    </item>
+    <item>
+      <title>Halaman web baru ChatGPT/OpenAI</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">1797609896670-blog-openai-sitemap-release-71b4bb5f-new-page</guid>
+      <pubDate>Fri, 18 Dec 2026 16:04:56 GMT</pubDate>
+      <description>OpenAI News (release): halaman web baru</description>
+    </item>
+    <item>
+      <title>Halaman web baru ChatGPT/OpenAI</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">1797609784377-blog-openai-sitemap-product-0d29ba91-new-page</guid>
+      <pubDate>Fri, 18 Dec 2026 16:03:03 GMT</pubDate>
+      <description>OpenAI News (product): halaman web baru</description>
+    </item>
+    <item>
+      <title>Meituan LongCat menambahkan longcat-2.6-flash-preview</title>
+      <link>https://x.com/i/web/status/2133955644055298389</link>
+      <guid isPermaLink="false">1797609664719-official-x-model-posts-3-62db16a8</guid>
+      <pubDate>Fri, 18 Dec 2026 16:01:04 GMT</pubDate>
+      <description>Official AI lab posts on X (group 3): 1 entri model baru
+
+Ditambahkan: longcat-2.6-flash-preview</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI menambahkan gpt-live-1.2</title>
+      <link>https://developers.openai.com/api/docs/changelog</link>
+      <guid isPermaLink="false">1797609617956-openai-api-changelog-2ff99104</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:17 GMT</pubDate>
+      <description>OpenAI API changelog: 1 entri model baru
+
+Ditambahkan: gpt-live-1.2</description>
+    </item>
+    <item>
+      <title>ChatGPT/OpenAI menambahkan gpt-live-1.2</title>
+      <link>https://developers.openai.com/api/docs/models/all</link>
+      <guid isPermaLink="false">1797609611702-openai-developer-all-models-6a335472</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:08 GMT</pubDate>
+      <description>OpenAI developer all models: 1 entri model baru
+
+Ditambahkan: gpt-live-1.2</description>
+    </item>
+    <item>
+      <title>Bocoran model Gemini: gemini-helium</title>
+      <link>https://aistudio.google.com/</link>
+      <guid isPermaLink="false">1797609024026-google-ai-studio-app-models-66849d05</guid>
+      <pubDate>Fri, 18 Dec 2026 15:50:22 GMT</pubDate>
+      <description>Google AI Studio bundle models: 1 bocoran model baru
+
+Ditambahkan: gemini-helium</description>
+    </item>
+    <item>
+      <title>Gemini menambahkan 2 models</title>
+      <link>https://ai.google.dev/gemini-api/docs/models</link>
+      <guid isPermaLink="false">1797608701163-gemini-api-models-77bfe1c7</guid>
+      <pubDate>Fri, 18 Dec 2026 15:45:01 GMT</pubDate>
+      <description>Gemini API models: 2 entri model baru
+
+Ditambahkan: gemini-4-helium, gemini-helium</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/ebc10a64a520e50320ef00413dfbdf38a9ecde99/providers/volcengine/models/coze-2-2-turbo-261215.toml</link>
+      <guid isPermaLink="false">1797607516049-models-dev-file-diffs-db2c8c6a</guid>
+      <pubDate>Fri, 18 Dec 2026 15:25:15 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: coze-2-2-turbo-261215, doubao-seed-character-251128</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): gemini-4-argon</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797606923342-models-dev-commits-1b71da0c</guid>
+      <pubDate>Fri, 18 Dec 2026 15:15:22 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-4-argon</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/bed3da6a8528e98cc3a1dc430d80b3711595cde5/providers/abacus/models/abacusai/Smaug-Flash.toml</link>
+      <guid isPermaLink="false">1797606910111-models-dev-file-diffs-f76b4568</guid>
+      <pubDate>Fri, 18 Dec 2026 15:15:09 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: abacusai/smaug-flash, gemini-4-argon</description>
+    </item>
+    <item>
+      <title>Meituan LongCat menambahkan longcat-2.6-flash-preview</title>
+      <link>https://longcat.ai/platform/docs/ChangeLog.html</link>
+      <guid isPermaLink="false">1797605297707-longcat-changelog-models-ce6917c1</guid>
+      <pubDate>Fri, 18 Dec 2026 14:48:17 GMT</pubDate>
+      <description>Meituan LongCat API changelog: 1 entri model baru
+
+Ditambahkan: longcat-2.6-flash-preview</description>
+    </item>
+    <item>
       <title>Katalog model berubah (referensi kode): deepseek-v4.1-flash</title>
       <link>https://github.com/anomalyco/models.dev/commits/dev</link>
       <guid isPermaLink="false">1797601535616-models-dev-commits-bc26e6bb</guid>
@@ -47,385 +434,6 @@ Ditambahkan: baai/innata-0-hand</description>
       <guid isPermaLink="false">1797588834072-artificial-analysis-api-free-b1e9243a</guid>
       <pubDate>Fri, 18 Dec 2026 10:13:52 GMT</pubDate>
       <description>Artificial Analysis API free LLM data: 2 baris hasil benchmark ditambahkan</description>
-    </item>
-    <item>
-      <title>Alibaba Qwen menambahkan 5 models</title>
-      <link>https://docs.qwencloud.com/changelog/models</link>
-      <guid isPermaLink="false">1797586483413-qwencloud-model-changelog-1d34ef71</guid>
-      <pubDate>Fri, 18 Dec 2026 09:34:41 GMT</pubDate>
-      <description>Qwen Cloud model changelog: 5 entri model baru
-
-Ditambahkan: qwen3-rerank, qwen3.5-ocr, qwen3.6-flash-us, qwen3.7-max-us, qwen3.7-plus-us</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1797582356258-artificial-analysis-llm-leaderboard-b5e78036</guid>
-      <pubDate>Fri, 18 Dec 2026 08:25:56 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 89 baris hasil benchmark ditambahkan, 88 dihapus</description>
-    </item>
-    <item>
-      <title>Hasil benchmark DeepSWE berubah</title>
-      <link>https://benchlm.ai/benchmarks/deepSwe</link>
-      <guid isPermaLink="false">1797581087002-deepswe-benchlm-mirror-3987fabb</guid>
-      <pubDate>Fri, 18 Dec 2026 08:04:45 GMT</pubDate>
-      <description>DeepSWE BenchLM mirror: 1 baris hasil benchmark ditambahkan, 1 dihapus</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 7 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/edenai/models/mistral-5-flash.toml</link>
-      <guid isPermaLink="false">1797575645119-models-dev-file-diffs-eccfdc05</guid>
-      <pubDate>Fri, 18 Dec 2026 06:34:04 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 7 new model leaks
-
-Ditambahkan: deepinfra/mistral-nemo, deepseek/deepseek-v4.1-flash-1214-fast, deepseek/deepseek-v4.1-flash-1214:tee, meta/muse-realtime-voice-1.0, mistral-nemo, reka-ai/deepseek-v4.1-flash-1214, reka-ai/deepseek-v4.1-flash-latest</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
-      <guid isPermaLink="false">1797567215308-artificial-analysis-api-free-5fb251a5</guid>
-      <pubDate>Fri, 18 Dec 2026 04:13:32 GMT</pubDate>
-      <description>Artificial Analysis API free LLM data: 1 baris hasil benchmark ditambahkan</description>
-    </item>
-    <item>
-      <title>NVIDIA menambahkan 2 models</title>
-      <link>https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/release-notes.html</link>
-      <guid isPermaLink="false">1797563736748-nvidia-nim-models-docs-f7b6b92a</guid>
-      <pubDate>Fri, 18 Dec 2026 03:15:35 GMT</pubDate>
-      <description>NVIDIA NIM model release notes: 2 entri model baru
-
-Ditambahkan: nemotron-3-ultra-550b, nemotron-3-ultra-550b-a</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: gemini-live-duplex-1</title>
-      <link>https://github.com/anomalyco/models.dev/blob/c498b3abff39714ced729a8ffc5592586144ad28/providers/google/models/gemini-live-duplex-1.toml</link>
-      <guid isPermaLink="false">1797563200990-models-dev-file-diffs-7163821f</guid>
-      <pubDate>Fri, 18 Dec 2026 03:06:40 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: gemini-live-duplex-1</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797563184695-models-dev-commits-e800cc82</guid>
-      <pubDate>Fri, 18 Dec 2026 03:06:24 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gemini-live-duplex-1, gpt-5.6-luna, gpt-6, qwen3.5-397b-a17b</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: inkling-interaction</title>
-      <link>https://artificialanalysis.ai/models/inkling-interaction</link>
-      <guid isPermaLink="false">1797557263648-artificial-analysis-model-discovery-a1f51fd9</guid>
-      <pubDate>Fri, 18 Dec 2026 01:27:43 GMT</pubDate>
-      <description>Artificial Analysis new model listings: 1 bocoran model baru
-
-Ditambahkan: inkling-interaction</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 4 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/c362f02d70a0639e50c8fb42536375d76e4d2180/providers/concentrate/models/jev-1.16.0.toml</link>
-      <guid isPermaLink="false">1797555256297-models-dev-file-diffs-24794d59</guid>
-      <pubDate>Fri, 18 Dec 2026 00:54:15 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 4 new model leaks
-
-Ditambahkan: deepseek-v4.1-flash-1214-abliterated, morph/deepseek-v4.1-flash-1214-abliterated, runware/deepseek-v4.1-flash-1214, runware/deepseek-v4.1-flash-latest</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan deepseek/deepseek-v4.1-flash-1214:tee</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797555241418-openrouter-models-827863cc</guid>
-      <pubDate>Fri, 18 Dec 2026 00:53:57 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: deepseek/deepseek-v4.1-flash-1214:tee</description>
-    </item>
-    <item>
-      <title>Gemini code reference: gemini-helium</title>
-      <link>https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/linux-arm/Antigravity.tar.gz</link>
-      <guid isPermaLink="false">1797553150159-google-antigravity-desktop-models-c7267039</guid>
-      <pubDate>Fri, 18 Dec 2026 00:18:36 GMT</pubDate>
-      <description>Google Antigravity desktop app model strings: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gemini-helium</description>
-    </item>
-    <item>
-      <title>OpenRouter menghapus meta/muse-spark-1.2-contributor</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797548536779-openrouter-models-86b8c6a0-confirmed-removal</guid>
-      <pubDate>Thu, 17 Dec 2026 23:02:10 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 removed model entry</description>
-    </item>
-    <item>
-      <title>OpenRouter menghapus meta/muse-spark-1.3-contributor</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797548395098-openrouter-models-da5d9f9a</guid>
-      <pubDate>Thu, 17 Dec 2026 22:59:46 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 removed model entry</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
-      <guid isPermaLink="false">1797545598087-artificial-analysis-api-free-f55fc619</guid>
-      <pubDate>Thu, 17 Dec 2026 22:13:16 GMT</pubDate>
-      <description>Artificial Analysis API free LLM data: 2 baris hasil benchmark ditambahkan</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: deepseek-4-1-flash-1214</title>
-      <link>https://github.com/anomalyco/models.dev/blob/c9aec3bafd71d187419845a4ec6f096d12c637aa/providers/verda/models/deepseek-4-1-flash-1214.toml</link>
-      <guid isPermaLink="false">1797543125366-models-dev-file-diffs-7d73e78f</guid>
-      <pubDate>Thu, 17 Dec 2026 21:32:04 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: deepseek-4-1-flash-1214</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797543110135-models-dev-commits-016c2ecf</guid>
-      <pubDate>Thu, 17 Dec 2026 21:31:49 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: deepseek-4-1-flash-1017, deepseek-4-1-flash-1214, kimi-k3-1</description>
-    </item>
-    <item>
-      <title>Halaman web baru ChatGPT/OpenAI</title>
-      <link>https://openai.com/index/pbc-impact-report-2026</link>
-      <guid isPermaLink="false">1797541432757-blog-openai-sitemap-company-8ecab7ae-new-page</guid>
-      <pubDate>Thu, 17 Dec 2026 21:03:50 GMT</pubDate>
-      <description>OpenAI News (company): halaman web baru</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://downloads.factory.ai/factory-cli/releases/1.36.1/linux/x64/droid</link>
-      <guid isPermaLink="false">1797541285174-factory-droid-registry-8f8e90a6</guid>
-      <pubDate>Thu, 17 Dec 2026 21:01:18 GMT</pubDate>
-      <description>Factory Droid packaged model registry: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: mistral-5-0-flash, mistral-5-0-nano, mistral-5-flash, mistral-5-nano</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797536397659-models-dev-commits-7c9a695c</guid>
-      <pubDate>Thu, 17 Dec 2026 19:39:57 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: deepseek-v4-flash-free, deepseek-v4.1-flash-1214-free, glm-5.3-flash-free, glm5.2, glm5.3</description>
-    </item>
-    <item>
-      <title>Halaman web baru Thinking Machines</title>
-      <link>https://thinkingmachines.ai/news/inkling-interaction</link>
-      <guid isPermaLink="false">1797536210709-blog-thinking-machines-news-919ff2f7-new-page</guid>
-      <pubDate>Thu, 17 Dec 2026 19:36:50 GMT</pubDate>
-      <description>Thinking Machines News: halaman web baru</description>
-    </item>
-    <item>
-      <title>Thinking Machines menambahkan inkling</title>
-      <link>https://thinkingmachines.ai/news/inkling-interaction</link>
-      <guid isPermaLink="false">1797535708487-thinking-machines-model-announcements-b3e53e27-model-page-release</guid>
-      <pubDate>Thu, 17 Dec 2026 19:28:28 GMT</pubDate>
-      <description>Thinking Machines official model announcements: 1 entri model baru
-
-Ditambahkan: inkling</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797535492533-models-dev-commits-b6c5055b</guid>
-      <pubDate>Thu, 17 Dec 2026 19:24:52 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: deepseek-v4-pro-0813, qwen3-2507, qwen3-coder, qwen3.5-27b, qwen3.8-flash-next</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/leaderboards/models</link>
-      <guid isPermaLink="false">1797534727043-artificial-analysis-llm-leaderboard-d0e2ed81</guid>
-      <pubDate>Thu, 17 Dec 2026 19:12:06 GMT</pubDate>
-      <description>Artificial Analysis LLM leaderboard: 91 baris hasil benchmark ditambahkan, 89 dihapus</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797534591216-models-dev-commits-3531f4e4</guid>
-      <pubDate>Thu, 17 Dec 2026 19:09:50 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: qwen3-235b-a22b-thinking-2507, qwen3.7-plus</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 2 new model leaks</title>
-      <link>https://artificialanalysis.ai/models/mistral-5-0-flash</link>
-      <guid isPermaLink="false">1797534578398-artificial-analysis-model-discovery-1a9a5ddf</guid>
-      <pubDate>Thu, 17 Dec 2026 19:09:36 GMT</pubDate>
-      <description>Artificial Analysis new model listings: 2 new model leaks
-
-Ditambahkan: mistral-5-flash, mistral-5-nano</description>
-    </item>
-    <item>
-      <title>NVIDIA menambahkan nvidia-nemotron-4</title>
-      <link>https://x.com/i/web/status/2133635804648128539</link>
-      <guid isPermaLink="false">1797533404180-official-x-model-posts-2-382c1469</guid>
-      <pubDate>Thu, 17 Dec 2026 18:50:03 GMT</pubDate>
-      <description>Official AI lab posts on X (group 2): 1 entri model baru
-
-Ditambahkan: nvidia-nemotron-4</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 2 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/f68712d58ce3d38dbbb9bd9676674705e078fa03/providers/openrouter/models/mistralai/mistral-5-flash.toml</link>
-      <guid isPermaLink="false">1797532362057-models-dev-file-diffs-02a8c0b3</guid>
-      <pubDate>Thu, 17 Dec 2026 18:32:40 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 2 new model leaks
-
-Ditambahkan: mistral/mistral-5-flash, mistral/mistral-5-nano</description>
-    </item>
-    <item>
-      <title>Halaman web baru Mistral AI</title>
-      <link>https://mistral.ai/news/mistral-5</link>
-      <guid isPermaLink="false">1797532075779-blog-mistral-328a24c4-new-page</guid>
-      <pubDate>Thu, 17 Dec 2026 18:27:54 GMT</pubDate>
-      <description>Mistral AI News: halaman web baru</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 6 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/227b563da3a17d0e2e9bac25a5b7be6af3506bc9/providers/chutes/models/dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE.toml</link>
-      <guid isPermaLink="false">1797532053823-models-dev-file-diffs-84c8211e</guid>
-      <pubDate>Thu, 17 Dec 2026 18:27:32 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 6 new model leaks
-
-Ditambahkan: ~recursive/flint-latest:free, dealignai/deepseek-v4.1-flash-1214-uncensored-tee, mistralai/mistral-5-flash, mistralai/mistral-5-nano, scx-ai-gp/deepseek-v4.1-flash-1214, scx-ai-gp/deepseek-v4.1-flash-latest</description>
-    </item>
-    <item>
-      <title>Bocoran model Meta: muse-realtime-voice-1.0</title>
-      <link>https://dev.meta.ai/docs/models/</link>
-      <guid isPermaLink="false">1797529985360-meta-model-api-docs-ssr-8ea7c4bd</guid>
-      <pubDate>Thu, 17 Dec 2026 17:53:00 GMT</pubDate>
-      <description>Meta Model API SSR catalog: 1 bocoran model baru
-
-Ditambahkan: muse-realtime-voice-1.0</description>
-    </item>
-    <item>
-      <title>Meta menambahkan muse-realtime-voice-1.0</title>
-      <link>https://api.meta.ai/v1/models</link>
-      <guid isPermaLink="false">1797529843567-meta-model-api-live-models-c630f7fa</guid>
-      <pubDate>Thu, 17 Dec 2026 17:50:43 GMT</pubDate>
-      <description>Meta Model API live models: 1 entri model baru
-
-Ditambahkan: muse-realtime-voice-1.0</description>
-    </item>
-    <item>
-      <title>Halaman web baru ChatGPT/OpenAI</title>
-      <link>https://openai.com/index/global-post-election-report</link>
-      <guid isPermaLink="false">1797529041152-blog-openai-44451c58-new-page</guid>
-      <pubDate>Thu, 17 Dec 2026 17:37:20 GMT</pubDate>
-      <description>OpenAI News: halaman web baru</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: jev-1.16.0</title>
-      <link>https://github.com/anomalyco/models.dev/blob/c291b2ce55cfaa4ddf8a0c4c0a3286d6de0c18d1/providers/typesafe/models/jev-1.16.0.toml</link>
-      <guid isPermaLink="false">1797529018635-models-dev-file-diffs-19162c62</guid>
-      <pubDate>Thu, 17 Dec 2026 17:36:57 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: jev-1.16.0</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: sensenova-6.9-flash</title>
-      <link>https://github.com/anomalyco/models.dev/blob/20eb3af8f5dc6e633e522b409b9387ec1c32ec0e/providers/sensenova/models/sensenova-6.9-flash.toml</link>
-      <guid isPermaLink="false">1797528712204-models-dev-file-diffs-adac1dce</guid>
-      <pubDate>Thu, 17 Dec 2026 17:31:51 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: sensenova-6.9-flash</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 3 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/b1f13a7e8f200c28ce1d79807cc22c23953f71ca/providers/oci/models/xai.grok-tts.toml</link>
-      <guid isPermaLink="false">1797527805450-models-dev-file-diffs-de2b4b9e</guid>
-      <pubDate>Thu, 17 Dec 2026 17:16:44 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 3 new model leaks
-
-Ditambahkan: minimax-m4, step-5, xai.grok-tts</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
-      <guid isPermaLink="false">1797527308378-blog-google-ai-f12e3850-new-page</guid>
-      <pubDate>Thu, 17 Dec 2026 17:08:27 GMT</pubDate>
-      <description>Google AI Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>IBM Granite menambahkan ibm-granite/granite-switch-4.2-preview</title>
-      <link>https://huggingface.co/ibm-granite/granite-switch-4.2-preview</link>
-      <guid isPermaLink="false">1797523445273-ibm-official-model-weights-b727a4bf</guid>
-      <pubDate>Thu, 17 Dec 2026 16:04:05 GMT</pubDate>
-      <description>IBM Granite official model weights: 1 entri model baru
-
-Ditambahkan: ibm-granite/granite-switch-4.2-preview</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan 2 models</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797523179598-openrouter-models-c2368566</guid>
-      <pubDate>Thu, 17 Dec 2026 15:59:33 GMT</pubDate>
-      <description>OpenRouter model catalog: 2 entri model baru
-
-Ditambahkan: mistralai/mistral-5-flash, mistralai/mistral-5-nano</description>
-    </item>
-    <item>
-      <title>Image, video &amp; audio labs menambahkan eleven_lipsync_v1</title>
-      <link>https://elevenlabs.io/docs/overview/models</link>
-      <guid isPermaLink="false">1797522664522-elevenlabs-models-docs-25697116</guid>
-      <pubDate>Thu, 17 Dec 2026 15:51:03 GMT</pubDate>
-      <description>ElevenLabs models docs: 1 entri model baru
-
-Ditambahkan: eleven_lipsync_v1</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex</title>
-      <link>https://github.com/anomalyco/models.dev/blob/d151de58d33faf3d604d6f723f58c62b8208ddf6/providers/fireworks-ai/models/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex.toml</link>
-      <guid isPermaLink="false">1797520541780-models-dev-file-diffs-dafb83c7</guid>
-      <pubDate>Thu, 17 Dec 2026 15:15:40 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex</description>
-    </item>
-    <item>
-      <title>Mistral AI menambahkan 4 models</title>
-      <link>https://docs.mistral.ai/models</link>
-      <guid isPermaLink="false">1797519406695-mistral-api-models-70c04ee4</guid>
-      <pubDate>Thu, 17 Dec 2026 14:56:46 GMT</pubDate>
-      <description>Mistral API model catalog: 4 entri model baru
-
-Ditambahkan: mistral-5-0-flash, mistral-5-0-nano, mistral-5-flash, mistral-5-nano</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</link>
-      <guid isPermaLink="false">1797518244914-blog-google-ai-68f99ea2-new-page</guid>
-      <pubDate>Thu, 17 Dec 2026 14:37:24 GMT</pubDate>
-      <description>Google AI Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): gemini-live-1</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797517819798-models-dev-commits-65db91b1</guid>
-      <pubDate>Thu, 17 Dec 2026 14:30:19 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gemini-live-1</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 5 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/86967af19bc4026f0ff1af60e9d6cff38f8ca4de/providers/azure/models/mai-image-2.7-flash.toml</link>
-      <guid isPermaLink="false">1797517806526-models-dev-file-diffs-9419341b</guid>
-      <pubDate>Thu, 17 Dec 2026 14:30:05 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 5 new model leaks
-
-Ditambahkan: gemini-live-1, mai-image-2.7, mai-image-2.7-flash, quiverai/arrow-2, quiverai/arrow-2-telos</description>
     </item>
   </channel>
 </rss>
