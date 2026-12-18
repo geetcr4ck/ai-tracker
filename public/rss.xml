@@ -6,6 +6,72 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Katalog model berubah (referensi kode): deepseek-v4.1-flash</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797601535616-models-dev-commits-bc26e6bb</guid>
+      <pubDate>Fri, 18 Dec 2026 13:45:35 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: deepseek-v4.1-flash</description>
+    </item>
+    <item>
+      <title>ByteDance Seed/Doubao menambahkan seedance-2-6</title>
+      <link>https://www.volcengine.com/docs/82379/1330310</link>
+      <guid isPermaLink="false">1797599924780-volcengine-ark-model-docs-19094dd6</guid>
+      <pubDate>Fri, 18 Dec 2026 13:18:42 GMT</pubDate>
+      <description>Volcengine Ark model list docs (Doubao / Seed): 1 entri model baru
+
+Ditambahkan: seedance-2-6</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: heabsy/deepseek-v4.1-flash-1214-uncensored</title>
+      <link>https://github.com/anomalyco/models.dev/blob/a07316d8ead85c7d06cd233c6546b37bbf386f09/providers/edenai/models/mistral-nemo.toml</link>
+      <guid isPermaLink="false">1797597134902-models-dev-file-diffs-6ab25bb8</guid>
+      <pubDate>Fri, 18 Dec 2026 12:32:13 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: heabsy/deepseek-v4.1-flash-1214-uncensored</description>
+    </item>
+    <item>
+      <title>Katalog model berubah: added baai/innata-0-hand</title>
+      <link>https://huggingface.co/baai/innata-0-hand</link>
+      <guid isPermaLink="false">1797590020268-official-huggingface-new-models-8463f60e</guid>
+      <pubDate>Fri, 18 Dec 2026 10:33:40 GMT</pubDate>
+      <description>Official vendor Hugging Face repositories: 1 entri model baru
+
+Ditambahkan: baai/innata-0-hand</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1797588834072-artificial-analysis-api-free-b1e9243a</guid>
+      <pubDate>Fri, 18 Dec 2026 10:13:52 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 2 baris hasil benchmark ditambahkan</description>
+    </item>
+    <item>
+      <title>Alibaba Qwen menambahkan 5 models</title>
+      <link>https://docs.qwencloud.com/changelog/models</link>
+      <guid isPermaLink="false">1797586483413-qwencloud-model-changelog-1d34ef71</guid>
+      <pubDate>Fri, 18 Dec 2026 09:34:41 GMT</pubDate>
+      <description>Qwen Cloud model changelog: 5 entri model baru
+
+Ditambahkan: qwen3-rerank, qwen3.5-ocr, qwen3.6-flash-us, qwen3.7-max-us, qwen3.7-plus-us</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/leaderboards/models</link>
+      <guid isPermaLink="false">1797582356258-artificial-analysis-llm-leaderboard-b5e78036</guid>
+      <pubDate>Fri, 18 Dec 2026 08:25:56 GMT</pubDate>
+      <description>Artificial Analysis LLM leaderboard: 89 baris hasil benchmark ditambahkan, 88 dihapus</description>
+    </item>
+    <item>
+      <title>Hasil benchmark DeepSWE berubah</title>
+      <link>https://benchlm.ai/benchmarks/deepSwe</link>
+      <guid isPermaLink="false">1797581087002-deepswe-benchlm-mirror-3987fabb</guid>
+      <pubDate>Fri, 18 Dec 2026 08:04:45 GMT</pubDate>
+      <description>DeepSWE BenchLM mirror: 1 baris hasil benchmark ditambahkan, 1 dihapus</description>
+    </item>
+    <item>
       <title>Model catalog changes: 7 new model leaks</title>
       <link>https://github.com/anomalyco/models.dev/blob/0e96173027ea4534f067fdd255c2e41c57ecc31c/providers/edenai/models/mistral-5-flash.toml</link>
       <guid isPermaLink="false">1797575645119-models-dev-file-diffs-eccfdc05</guid>
@@ -360,78 +426,6 @@ Ditambahkan: gemini-live-1</description>
       <description>anomalyco/models.dev model file diffs: 5 new model leaks
 
 Ditambahkan: gemini-live-1, mai-image-2.7, mai-image-2.7-flash, quiverai/arrow-2, quiverai/arrow-2-telos</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): claude-haiku-5.5</title>
-      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
-      <guid isPermaLink="false">1797516914617-models-dev-commits-f3451d01</guid>
-      <pubDate>Thu, 17 Dec 2026 14:15:14 GMT</pubDate>
-      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: claude-haiku-5.5</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: in.anthropic.claude-haiku-5-5</title>
-      <link>https://github.com/anomalyco/models.dev/blob/e19c08f02351c13a169c5757687d042b19d62462/providers/amazon-bedrock/models/in.anthropic.claude-haiku-5-5.toml</link>
-      <guid isPermaLink="false">1797516901581-models-dev-file-diffs-3fe0f150</guid>
-      <pubDate>Thu, 17 Dec 2026 14:15:00 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: in.anthropic.claude-haiku-5-5</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: perplexity/hydra-1-flash</title>
-      <link>https://github.com/anomalyco/models.dev/blob/9ee369fdc521b41797bd6b5a470008cdbe38931a/providers/nano-gpt/models/perplexity/hydra-1-flash.toml</link>
-      <guid isPermaLink="false">1797510831666-models-dev-file-diffs-b1c96268</guid>
-      <pubDate>Thu, 17 Dec 2026 12:33:50 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: perplexity/hydra-1-flash</description>
-    </item>
-    <item>
-      <title>Image, video &amp; audio labs menambahkan pixverse-7</title>
-      <link>https://x.com/i/web/status/2133480946028699989</link>
-      <guid isPermaLink="false">1797496483081-official-x-model-posts-4-ab29f0fb</guid>
-      <pubDate>Thu, 17 Dec 2026 08:34:42 GMT</pubDate>
-      <description>Official AI lab posts on X (group 4): 1 entri model baru
-
-Ditambahkan: pixverse-7</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): model identifiers</title>
-      <link>https://github.com/openclaw/openclaw/releases</link>
-      <guid isPermaLink="false">1797493615172-openclaw-github-releases-32908f06</guid>
-      <pubDate>Thu, 17 Dec 2026 07:46:54 GMT</pubDate>
-      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: deepseek-v4-flash, minimax-m2.7</description>
-    </item>
-    <item>
-      <title>Katalog model berubah: added baai/tac-vla</title>
-      <link>https://huggingface.co/baai/tac-vla</link>
-      <guid isPermaLink="false">1797493603245-official-huggingface-new-models-f260fbd1</guid>
-      <pubDate>Thu, 17 Dec 2026 07:46:41 GMT</pubDate>
-      <description>Official vendor Hugging Face repositories: 1 entri model baru
-
-Ditambahkan: baai/tac-vla</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 3 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/31ae65c3032e54d9378ddd7dcaa13c6a62bed1de/providers/vercel/models/google/gemini-live-1.toml</link>
-      <guid isPermaLink="false">1797489455638-models-dev-file-diffs-41c9eade</guid>
-      <pubDate>Thu, 17 Dec 2026 06:37:34 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 3 new model leaks
-
-Ditambahkan: google/gemini-live-1, google/gemini-live-duplex-1, meta/muse-video-2.0</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): glm-5.4</title>
-      <link>https://downloads.factory.ai/factory-cli/releases/1.36.0/linux/x64/droid</link>
-      <guid isPermaLink="false">1797488519821-factory-droid-registry-3fda1954</guid>
-      <pubDate>Thu, 17 Dec 2026 06:21:53 GMT</pubDate>
-      <description>Factory Droid packaged model registry: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: glm-5.4</description>
     </item>
   </channel>
 </rss>
