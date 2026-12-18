@@ -6,6 +6,56 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Bocoran model dari katalog: inkling-interaction</title>
+      <link>https://artificialanalysis.ai/models/inkling-interaction</link>
+      <guid isPermaLink="false">1797557263648-artificial-analysis-model-discovery-a1f51fd9</guid>
+      <pubDate>Fri, 18 Dec 2026 01:27:43 GMT</pubDate>
+      <description>Artificial Analysis new model listings: 1 bocoran model baru
+
+Ditambahkan: inkling-interaction</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 4 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/c362f02d70a0639e50c8fb42536375d76e4d2180/providers/concentrate/models/jev-1.16.0.toml</link>
+      <guid isPermaLink="false">1797555256297-models-dev-file-diffs-24794d59</guid>
+      <pubDate>Fri, 18 Dec 2026 00:54:15 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 4 new model leaks
+
+Ditambahkan: deepseek-v4.1-flash-1214-abliterated, morph/deepseek-v4.1-flash-1214-abliterated, runware/deepseek-v4.1-flash-1214, runware/deepseek-v4.1-flash-latest</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan deepseek/deepseek-v4.1-flash-1214:tee</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797555241418-openrouter-models-827863cc</guid>
+      <pubDate>Fri, 18 Dec 2026 00:53:57 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: deepseek/deepseek-v4.1-flash-1214:tee</description>
+    </item>
+    <item>
+      <title>Gemini code reference: gemini-helium</title>
+      <link>https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/linux-arm/Antigravity.tar.gz</link>
+      <guid isPermaLink="false">1797553150159-google-antigravity-desktop-models-c7267039</guid>
+      <pubDate>Fri, 18 Dec 2026 00:18:36 GMT</pubDate>
+      <description>Google Antigravity desktop app model strings: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: gemini-helium</description>
+    </item>
+    <item>
+      <title>OpenRouter menghapus meta/muse-spark-1.2-contributor</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797548536779-openrouter-models-86b8c6a0-confirmed-removal</guid>
+      <pubDate>Thu, 17 Dec 2026 23:02:10 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 removed model entry</description>
+    </item>
+    <item>
+      <title>OpenRouter menghapus meta/muse-spark-1.3-contributor</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797548395098-openrouter-models-da5d9f9a</guid>
+      <pubDate>Thu, 17 Dec 2026 22:59:46 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 removed model entry</description>
+    </item>
+    <item>
       <title>Hasil benchmark Artificial Analysis berubah</title>
       <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
       <guid isPermaLink="false">1797545598087-artificial-analysis-api-free-f55fc619</guid>
@@ -384,58 +434,6 @@ Ditambahkan: deepseek-ai/deepseek-v4.1-flash-1214-abliterated, kimi-k3-1-pro-abl
       <description>anomalyco/models.dev model file diffs: 2 new model leaks
 
 Ditambahkan: accounts/fireworks/models/minimax-m4, z-ai/glm-5.3-flash</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: gpt-6.3-astra@eu</title>
-      <link>https://github.com/anomalyco/models.dev/blob/5687789558716b15f0648536eadea997a3fde899/providers/requesty/models/gpt-6.3-astra@eu.toml</link>
-      <guid isPermaLink="false">1797480199606-models-dev-file-diffs-ea874993</guid>
-      <pubDate>Thu, 17 Dec 2026 04:03:18 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: gpt-6.3-astra@eu</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 2 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/9804ee036997a3cddb5dd725fd36db5ef23054c0/providers/meta/models/muse-image-2.0.toml</link>
-      <guid isPermaLink="false">1797479593946-models-dev-file-diffs-057ab2a3</guid>
-      <pubDate>Thu, 17 Dec 2026 03:53:13 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 2 new model leaks
-
-Ditambahkan: muse-image-2.0, muse-video-2.0</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 7 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/85dd0ba4c29e07d3368fe0d8d86aa2d7fd2749b9/providers/openrouter/models/levanto/sage2.toml</link>
-      <guid isPermaLink="false">1797468793169-models-dev-file-diffs-47e08aa7</guid>
-      <pubDate>Thu, 17 Dec 2026 00:53:12 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 7 new model leaks
-
-Ditambahkan: ~perplexity/guardian-decider-latest, abliteration-abliterated-model-large-flash-v2, levanto/sage2, meta/muse-image-2.0, perplexity/guardian-1-decider, typesafe-ai/jev-1.16.0, typesafe/jev-1.16</description>
-    </item>
-    <item>
-      <title>Model catalog changes: 4 new model leaks</title>
-      <link>https://github.com/anomalyco/models.dev/blob/17d4b6ef7ff3a1ffc338d3575961aa2be1d015a0/providers/llmgateway-providers/models/canopywave/deepseek-v4.1-flash-1214.toml</link>
-      <guid isPermaLink="false">1797468743138-models-dev-file-diffs-0d7023de</guid>
-      <pubDate>Thu, 17 Dec 2026 00:52:22 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 4 new model leaks
-
-Ditambahkan: canopywave/deepseek-v4.1-flash-1214, canopywave/deepseek-v4.1-flash-latest, together-ai/deepseek-v4.1-flash-1214, together-ai/deepseek-v4.1-flash-latest</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan levanto/sage2</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797467115029-openrouter-models-8f60c729</guid>
-      <pubDate>Thu, 17 Dec 2026 00:25:11 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: levanto/sage2</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
-      <guid isPermaLink="false">1797466364553-artificial-analysis-api-free-68676404</guid>
-      <pubDate>Thu, 17 Dec 2026 00:12:42 GMT</pubDate>
-      <description>Artificial Analysis API free LLM data: 26 baris hasil benchmark ditambahkan, 26 dihapus</description>
     </item>
   </channel>
 </rss>
