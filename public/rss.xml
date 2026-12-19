@@ -6,6 +6,76 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Katalog model berubah (referensi kode): glm-5.3-fast</title>
+      <link>https://github.com/anomalyco/models.dev/commits/dev</link>
+      <guid isPermaLink="false">1797662544207-models-dev-commits-e6ccfe36</guid>
+      <pubDate>Sat, 19 Dec 2026 06:42:23 GMT</pubDate>
+      <description>anomalyco/models.dev commit feed: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: glm-5.3-fast</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 4 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/e3c9e7e10f477e01ca431ecf37a4f1c5c5d45942/providers/kilo/models/prime-intellect/intellect-4.toml</link>
+      <guid isPermaLink="false">1797662531381-models-dev-file-diffs-c6ef3a26</guid>
+      <pubDate>Sat, 19 Dec 2026 06:42:10 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 4 new model leaks
+
+Ditambahkan: google-vertex/gemini-helium, prime-intellect/intellect-4, prime-intellect/intellect-4:free, tee/kimi-k3.1-pro-uncensored</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 2 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/2bba9686683d94a74116291b15aa2f8019f6c8a9/providers/opencode/models/glm-5.3-fast.toml</link>
+      <guid isPermaLink="false">1797660108846-models-dev-file-diffs-9f4e9d35</guid>
+      <pubDate>Sat, 19 Dec 2026 06:01:48 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 2 new model leaks
+
+Ditambahkan: glm-5.3-fast, kimi-k3.1-pro-fast</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 11 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/5cfea15519b98320a1d4a0f96dd991887da892d5/providers/phala/models/ath-maas/ovisocr3.toml</link>
+      <guid isPermaLink="false">1797654547932-models-dev-file-diffs-19623e02</guid>
+      <pubDate>Sat, 19 Dec 2026 04:29:07 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 11 new model leaks
+
+Ditambahkan: ath-maas/ovisocr3, paddlepaddle/paddleocr-vl-1.6, phala/deepseek-v4.1-flash-1017-uncensored, phala/deepseek-v4.1-flash-1214-uncensored, phala/gemma-4-26b-a4b-uncensored, phala/glm-5.3-uncensored, phala/kimi-k3.1-pro-uncensored, phala/qwen3.8-27b-uncensored, phala/qwen4-35b-a3b-uncensored, xiaomi/xiaomi-ocr-0, z-ai/glm-ocr</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan prime-intellect/intellect-4:free</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797654360724-openrouter-models-eba270b5</guid>
+      <pubDate>Sat, 19 Dec 2026 04:25:52 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: prime-intellect/intellect-4:free</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan prime-intellect/intellect-4</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797653481858-openrouter-models-f590fb76</guid>
+      <pubDate>Sat, 19 Dec 2026 04:11:16 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: prime-intellect/intellect-4</description>
+    </item>
+    <item>
+      <title>Bocoran model dari katalog: minimaxai/minimax-m4</title>
+      <link>https://github.com/anomalyco/models.dev/blob/14a8eecebb5a1e31dcda897008620e0751de8f47/providers/abacus/models/MiniMaxAI/MiniMax-M4.toml</link>
+      <guid isPermaLink="false">1797653169107-models-dev-file-diffs-c2ad15de</guid>
+      <pubDate>Sat, 19 Dec 2026 04:06:08 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: minimaxai/minimax-m4</description>
+    </item>
+    <item>
+      <title>Hasil benchmark Artificial Analysis berubah</title>
+      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
+      <guid isPermaLink="false">1797646467176-artificial-analysis-api-free-54817588</guid>
+      <pubDate>Sat, 19 Dec 2026 02:14:24 GMT</pubDate>
+      <description>Artificial Analysis API free LLM data: 3 baris hasil benchmark ditambahkan, 2 dihapus</description>
+    </item>
+    <item>
       <title>Halaman web baru Claude</title>
       <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
       <guid isPermaLink="false">1797644496554-anthropic-news-d0c2f4a5-new-page</guid>
@@ -366,72 +436,6 @@ Ditambahkan: ~google/gemini-helium-latest</description>
       <description>OpenRouter model catalog: 1 entri model baru
 
 Ditambahkan: bytedance/seedance-2.6</description>
-    </item>
-    <item>
-      <title>Halaman web baru ChatGPT/OpenAI</title>
-      <link>https://openai.com/index/market-beyond-your-means</link>
-      <guid isPermaLink="false">1797613276069-blog-openai-sitemap-product-c764b4be-new-page</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:15 GMT</pubDate>
-      <description>OpenAI News (product): halaman web baru</description>
-    </item>
-    <item>
-      <title>Katalog model berubah (referensi kode): gpt-live-1.2</title>
-      <link>https://github.com/openai/openai-python/blob/e5c61a964e4c0a20a5018d2bbdc1d17c220ed327/src/openai/types/live/media_session_config_param.py</link>
-      <guid isPermaLink="false">1797613200730-openai-sdk-models-d6adf578</guid>
-      <pubDate>Fri, 18 Dec 2026 16:59:59 GMT</pubDate>
-      <description>OpenAI Python SDK model types: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gpt-live-1.2</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan google/gemini-helium</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797612753248-openrouter-models-0c7c271d</guid>
-      <pubDate>Fri, 18 Dec 2026 16:52:25 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: google/gemini-helium</description>
-    </item>
-    <item>
-      <title>Halaman web baru Gemini</title>
-      <link>https://deepmind.google/blog/introducing-gemini-helium</link>
-      <guid isPermaLink="false">1797611933779-blog-deepmind-d065a76c-new-page</guid>
-      <pubDate>Fri, 18 Dec 2026 16:38:52 GMT</pubDate>
-      <description>Google DeepMind Blog: halaman web baru</description>
-    </item>
-    <item>
-      <title>Gemini menambahkan gemini-helium</title>
-      <link>https://x.com/i/web/status/2133964488571547738</link>
-      <guid isPermaLink="false">1797611768377-official-x-model-posts-2-4c701b7c</guid>
-      <pubDate>Fri, 18 Dec 2026 16:36:08 GMT</pubDate>
-      <description>Official AI lab posts on X (group 2): 1 entri model baru
-
-Ditambahkan: gemini-helium</description>
-    </item>
-    <item>
-      <title>Gemini menambahkan gemini-helium</title>
-      <link>https://deepmind.google/models/</link>
-      <guid isPermaLink="false">1797611744354-google-deepmind-models-index-3b079370</guid>
-      <pubDate>Fri, 18 Dec 2026 16:35:44 GMT</pubDate>
-      <description>Google DeepMind models index: 1 entri model baru
-
-Ditambahkan: gemini-helium</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan gpt-live-1.2</title>
-      <link>https://x.com/i/web/status/2133961310098583746</link>
-      <guid isPermaLink="false">1797611012784-official-x-model-posts-2-9f378544</guid>
-      <pubDate>Fri, 18 Dec 2026 16:23:32 GMT</pubDate>
-      <description>Official AI lab posts on X (group 2): 1 entri model baru
-
-Ditambahkan: gpt-live-1.2</description>
-    </item>
-    <item>
-      <title>Halaman web baru ChatGPT/OpenAI</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid isPermaLink="false">1797610611711-blog-openai-da114cb5-new-page</guid>
-      <pubDate>Fri, 18 Dec 2026 16:16:51 GMT</pubDate>
-      <description>OpenAI News: halaman web baru</description>
     </item>
   </channel>
 </rss>
