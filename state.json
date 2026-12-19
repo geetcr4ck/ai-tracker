@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793918970185-thinking-machines-official-code-models-0a0ee161",
-    "1793920817919-devin-desktop-models-docs-e83c5530",
-    "1793922183866-thinking-machines-model-announcements-43a057f4-model-page-release",
-    "1793922251901-official-x-model-posts-1c152b18",
-    "1793923378943-artificial-analysis-model-discovery-15d969d2",
     "1793951958142-alibaba-model-studio-models-e858fe1a",
     "1793956273003-qwen-cn-newly-released-models-28761df1",
     "1793959278610-official-huggingface-lab-rotation-b3a62e26",
@@ -499,6 +494,11 @@
     "1797609919520-openai-models-docs-842288eb-confirmed-removal",
     "1797610315865-openai-openapi-spec-models-d84941fe",
     "1797610366407-openai-news-rss-ceb644cb-model-page",
-    "1797610443249-artificial-analysis-api-free-6288007d"
+    "1797610443249-artificial-analysis-api-free-6288007d",
+    "1797611768377-official-x-model-posts-2-4c701b7c",
+    "1797611933779-blog-deepmind-d065a76c-new-page",
+    "1797612753248-openrouter-models-0c7c271d",
+    "1797613200730-openai-sdk-models-d6adf578",
+    "1797613276069-blog-openai-sitemap-product-c764b4be-new-page"
   ]
 }

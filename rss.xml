@@ -6,6 +6,40 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Bocoran model dari katalog: meta/muse-glimmer-1.5</title>
+      <link>https://github.com/anomalyco/models.dev/blob/ff5735ea99ea529c60f03d1c334721a89b4883df/providers/kilo/models/meta/muse-glimmer-1.5.toml</link>
+      <guid isPermaLink="false">1797683509665-models-dev-file-diffs-52160511</guid>
+      <pubDate>Sat, 19 Dec 2026 12:31:48 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
+
+Ditambahkan: meta/muse-glimmer-1.5</description>
+    </item>
+    <item>
+      <title>Hasil benchmark DeepSWE berubah</title>
+      <link>https://benchlm.ai/benchmarks/deepSwe</link>
+      <guid isPermaLink="false">1797672451375-deepswe-benchlm-mirror-565ed785</guid>
+      <pubDate>Sat, 19 Dec 2026 09:27:29 GMT</pubDate>
+      <description>DeepSWE BenchLM mirror: 1 baris hasil benchmark ditambahkan, 1 dihapus</description>
+    </item>
+    <item>
+      <title>Katalog model berubah (referensi kode): model identifiers</title>
+      <link>https://github.com/openclaw/openclaw/releases</link>
+      <guid isPermaLink="false">1797669838831-openclaw-github-releases-03c38462</guid>
+      <pubDate>Sat, 19 Dec 2026 08:43:58 GMT</pubDate>
+      <description>openclaw/openclaw GitHub releases: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
+
+Ditambahkan: deepseek-v4, gemini-helium, gpt-5</description>
+    </item>
+    <item>
+      <title>OpenRouter menambahkan meta/muse-glimmer-1.5</title>
+      <link>https://openrouter.ai/models</link>
+      <guid isPermaLink="false">1797667901605-openrouter-models-b39bd093</guid>
+      <pubDate>Sat, 19 Dec 2026 08:11:36 GMT</pubDate>
+      <description>OpenRouter model catalog: 1 entri model baru
+
+Ditambahkan: meta/muse-glimmer-1.5</description>
+    </item>
+    <item>
       <title>Katalog model berubah (referensi kode): glm-5.3-fast</title>
       <link>https://github.com/anomalyco/models.dev/commits/dev</link>
       <guid isPermaLink="false">1797662544207-models-dev-commits-e6ccfe36</guid>
@@ -400,42 +434,6 @@ Ditambahkan: gemini-helium</description>
       <description>Official AI lab posts on X (group 4): 1 entri model baru
 
 Ditambahkan: beam-1.0</description>
-    </item>
-    <item>
-      <title>Bocoran model dari katalog: jev-1.16</title>
-      <link>https://github.com/anomalyco/models.dev/blob/167d18ecc4b3620e99e67af93f6010ab572d4cb4/providers/opencode-go/models/jev-1.16.toml</link>
-      <guid isPermaLink="false">1797613519316-models-dev-file-diffs-170e845f</guid>
-      <pubDate>Fri, 18 Dec 2026 17:05:18 GMT</pubDate>
-      <description>anomalyco/models.dev model file diffs: 1 bocoran model baru
-
-Ditambahkan: jev-1.16</description>
-    </item>
-    <item>
-      <title>Gemini code reference: model identifiers</title>
-      <link>https://unpkg.com/@google/genai@3.12.0/dist/web/web.d.ts</link>
-      <guid isPermaLink="false">1797613446641-google-genai-js-models-6029b082</guid>
-      <pubDate>Fri, 18 Dec 2026 17:04:04 GMT</pubDate>
-      <description>Google GenAI JS: referensi model ditemukan di kode/tes; ketersediaan dan spesifikasi belum dikonfirmasi
-
-Ditambahkan: gemini-helium, gemini-transcribe-1</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan ~google/gemini-helium-latest</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797613451278-openrouter-models-48660bb0</guid>
-      <pubDate>Fri, 18 Dec 2026 17:03:58 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: ~google/gemini-helium-latest</description>
-    </item>
-    <item>
-      <title>OpenRouter menambahkan bytedance/seedance-2.6</title>
-      <link>https://openrouter.ai/models</link>
-      <guid isPermaLink="false">1797613302376-openrouter-models-5cabd04f</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:38 GMT</pubDate>
-      <description>OpenRouter model catalog: 1 entri model baru
-
-Ditambahkan: bytedance/seedance-2.6</description>
     </item>
   </channel>
 </rss>
