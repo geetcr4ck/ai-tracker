@@ -1,10 +1,5 @@
 {
   "seenIds": [
-    "1793951958142-alibaba-model-studio-models-e858fe1a",
-    "1793956273003-qwen-cn-newly-released-models-28761df1",
-    "1793959278610-official-huggingface-lab-rotation-b3a62e26",
-    "1793981074547-openrouter-models-6b05527b",
-    "1793983900047-microsoft-command-line-sitemap-2fbc9f66-new-page",
     "1793989902771-openrouter-models-da199f3f",
     "1793995462054-arena-live-model-roster-746ac160",
     "1794011685445-openrouter-models-85ec43ea",
@@ -499,6 +494,11 @@
     "1797611933779-blog-deepmind-d065a76c-new-page",
     "1797612753248-openrouter-models-0c7c271d",
     "1797613200730-openai-sdk-models-d6adf578",
-    "1797613276069-blog-openai-sitemap-product-c764b4be-new-page"
+    "1797613276069-blog-openai-sitemap-product-c764b4be-new-page",
+    "1797614499888-models-dev-file-diffs-b428ec59",
+    "1797614511494-models-dev-commits-f9ca3863",
+    "1797614731492-models-dev-commits-261b5930",
+    "1797614745033-openrouter-models-3f0862e3",
+    "1797614833215-blog-openai-daf0c494-new-page"
   ]
 }
