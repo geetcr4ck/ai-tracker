@@ -6,6 +6,40 @@
     <description>Radar perubahan AI dari ai-tracker</description>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geetcr4ck.github.io/ai-tracker/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Halaman web baru Claude</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <guid isPermaLink="false">1797644496554-anthropic-news-d0c2f4a5-new-page</guid>
+      <pubDate>Sat, 19 Dec 2026 01:41:36 GMT</pubDate>
+      <description>Anthropic news: halaman web baru</description>
+    </item>
+    <item>
+      <title>Model catalog changes: 7 new model leaks</title>
+      <link>https://github.com/anomalyco/models.dev/blob/5aed6ab85db5323d79a59a3135f86a0902241924/providers/kilo/models/liquid/lfm-3-1.7b:free.toml</link>
+      <guid isPermaLink="false">1797641377895-models-dev-file-diffs-e6d054d9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:49:37 GMT</pubDate>
+      <description>anomalyco/models.dev model file diffs: 7 new model leaks
+
+Ditambahkan: ~moonshotai/kimi-latest:tee, celeris/celeris-1.1-decision, google-ai-studio/gemini-helium, klingai/kling-4.5-preview, liquid/lfm-3-1.7b:free, moonshotai/kimi-k3:tee, tee/deepseek-v4.1-flash-1214-uncensored</description>
+    </item>
+    <item>
+      <title>Bocoran model LM Arena: dreamina-seedance-2.6</title>
+      <link>https://arena.ai/</link>
+      <guid isPermaLink="false">1797639128663-arena-live-model-roster-2bbb4dab</guid>
+      <pubDate>Sat, 19 Dec 2026 00:12:08 GMT</pubDate>
+      <description>Arena live selectable-model roster: 1 bocoran model baru
+
+Ditambahkan: dreamina-seedance-2.6</description>
+    </item>
+    <item>
+      <title>NVIDIA menambahkan nvidia/nemotron-labs-cascade-3-30b-a3b</title>
+      <link>https://huggingface.co/nvidia/nemotron-labs-cascade-3-30b-a3b</link>
+      <guid isPermaLink="false">1797635442118-nvidia-official-model-weights-01bef8ae</guid>
+      <pubDate>Fri, 18 Dec 2026 23:10:41 GMT</pubDate>
+      <description>NVIDIA Nemotron official model weights: 1 entri model baru
+
+Ditambahkan: nvidia/nemotron-labs-cascade-3-30b-a3b</description>
+    </item>
+    <item>
       <title>Halaman web baru ChatGPT/OpenAI</title>
       <link>https://openai.com/index/faster-inference-with-etched</link>
       <guid isPermaLink="false">1797634173986-blog-openai-49e54831-new-page</guid>
@@ -398,38 +432,6 @@ Ditambahkan: gpt-live-1.2</description>
       <guid isPermaLink="false">1797610611711-blog-openai-da114cb5-new-page</guid>
       <pubDate>Fri, 18 Dec 2026 16:16:51 GMT</pubDate>
       <description>OpenAI News: halaman web baru</description>
-    </item>
-    <item>
-      <title>Halaman web baru Claude</title>
-      <link>https://www.anthropic.com/research/progress-on-flashprove</link>
-      <guid isPermaLink="false">1797610586392-blog-anthropic-research-9470a57c-new-page</guid>
-      <pubDate>Fri, 18 Dec 2026 16:16:25 GMT</pubDate>
-      <description>Anthropic Research: halaman web baru</description>
-    </item>
-    <item>
-      <title>Hasil benchmark Artificial Analysis berubah</title>
-      <link>https://artificialanalysis.ai/api/v2/language/models/free</link>
-      <guid isPermaLink="false">1797610443249-artificial-analysis-api-free-6288007d</guid>
-      <pubDate>Fri, 18 Dec 2026 16:14:01 GMT</pubDate>
-      <description>Artificial Analysis API free LLM data: 188 baris hasil benchmark ditambahkan, 188 dihapus</description>
-    </item>
-    <item>
-      <title>ChatGPT/OpenAI menambahkan 2 models</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid isPermaLink="false">1797610366407-openai-news-rss-ceb644cb-model-page</guid>
-      <pubDate>Fri, 18 Dec 2026 16:12:46 GMT</pubDate>
-      <description>OpenAI News RSS: 2 entri model baru
-
-Ditambahkan: gpt-live-1, gpt-live-1.2</description>
-    </item>
-    <item>
-      <title>Bocoran model ChatGPT/OpenAI: gpt-live-1.2</title>
-      <link>https://github.com/openai/openai-openapi/commit/856f7eb2312c79069f5bdbffeb124fac15c3dc9a</link>
-      <guid isPermaLink="false">1797610315865-openai-openapi-spec-models-d84941fe</guid>
-      <pubDate>Fri, 18 Dec 2026 16:11:53 GMT</pubDate>
-      <description>OpenAI API spec: 1 bocoran model baru
-
-Ditambahkan: gpt-live-1.2</description>
     </item>
   </channel>
 </rss>
